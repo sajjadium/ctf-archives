@@ -1,0 +1,102 @@
+VERSION ""
+
+
+NS_ :
+
+BS_:
+
+BU_: COCKPIT ENGINE TRANS ABS WORLD
+
+
+BO_ 192 PEDALS: 8 COCKPIT
+ SG_ ThrottlePedal : 0|8@1+ (1,0) [0|100] "%" ENGINE,TRANS
+ SG_ BrakePedal : 8|8@1+ (1,0) [0|100] "%" ABS,TRANS
+ SG_ DriveSelected : 16|1@1+ (1,0) [0|1] "" TRANS
+
+BO_ 196 STEERING: 8 COCKPIT
+ SG_ SteeringAngle : 0|16@1- (0.1,0) [-450|450] "deg" ABS
+
+BO_ 200 ENGINE_STATUS: 8 ENGINE
+ SG_ EngineSpeed : 0|16@1+ (1,0) [0|8000] "rpm" COCKPIT,TRANS
+ SG_ EngineTorque : 16|16@1- (1,0) [-500|500] "Nm" COCKPIT,TRANS
+ SG_ CoolantTemp : 32|8@1+ (1,-40) [-40|215] "degC" COCKPIT
+ SG_ ThrottleActual : 40|8@1+ (1,0) [0|100] "%" COCKPIT
+ SG_ RevLimiter : 48|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ Overheat : 49|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ LimpMode : 50|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ PedalTimeout : 51|1@1+ (1,0) [0|1] "" COCKPIT
+
+BO_ 416 TRANS_STATUS: 8 TRANS
+ SG_ VehicleSpeed : 0|16@1+ (0.01,0) [0|655.35] "km/h" ABS,COCKPIT,ENGINE
+ SG_ Gear : 16|8@1+ (1,0) [0|6] "" COCKPIT,ENGINE
+ SG_ Shifting : 24|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ EngineTimeout : 25|1@1+ (1,0) [0|1] "" COCKPIT
+
+BO_ 432 WHEEL_SPEEDS: 8 ABS
+ SG_ WheelSpeedFL : 0|16@1+ (0.01,0) [0|655.35] "km/h" COCKPIT
+ SG_ WheelSpeedFR : 16|16@1+ (0.01,0) [0|655.35] "km/h" COCKPIT
+ SG_ WheelSpeedRL : 32|16@1+ (0.01,0) [0|655.35] "km/h" COCKPIT
+ SG_ WheelSpeedRR : 48|16@1+ (0.01,0) [0|655.35] "km/h" COCKPIT
+
+BO_ 440 ABS_STATUS: 8 ABS
+ SG_ BrakeForce : 0|16@1- (1,0) [-32768|32767] "N" TRANS,COCKPIT
+ SG_ AbsActiveFL : 16|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ AbsActiveFR : 17|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ AbsActiveRL : 18|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ AbsActiveRR : 19|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ WheelLockedFL : 24|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ WheelLockedFR : 25|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ WheelLockedRL : 26|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ WheelLockedRR : 27|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ AbsDisabled : 32|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ AbsFault : 33|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ ScrubForce : 40|16@1+ (1,0) [0|65535] "N" TRANS
+
+BO_ 448 DYNAMICS: 8 ABS
+ SG_ YawRate : 0|16@1- (0.01,0) [-327.68|327.67] "deg/s" COCKPIT
+ SG_ LateralAccel : 16|16@1- (0.01,0) [-327.68|327.67] "m/s2" COCKPIT
+ SG_ Understeer : 32|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ Oversteer : 33|1@1+ (1,0) [0|1] "" COCKPIT
+ SG_ SteeringTimeout : 34|1@1+ (1,0) [0|1] "" COCKPIT
+
+BO_ 768 ENVIRONMENT: 8 WORLD
+ SG_ SurfaceGripFL : 0|8@1+ (0.01,0) [0|2.55] "" ABS,TRANS
+ SG_ SurfaceGripFR : 8|8@1+ (0.01,0) [0|2.55] "" ABS,TRANS
+ SG_ SurfaceGripRL : 16|8@1+ (0.01,0) [0|2.55] "" ABS,TRANS
+ SG_ SurfaceGripRR : 24|8@1+ (0.01,0) [0|2.55] "" ABS,TRANS
+ SG_ RollingResistance : 32|8@1+ (0.001,0) [0|0.255] "" TRANS
+ SG_ DragFactor : 40|8@1+ (0.01,0) [0|2.55] "" TRANS
+ SG_ RoadGrade : 48|8@1- (1,0) [-128|127] "%" TRANS
+
+
+CM_ BU_ COCKPIT "Pedal module, steering angle sensor and instrument cluster (vcar cockpit).";
+CM_ BU_ ENGINE "Engine ECU (vcar engine).";
+CM_ BU_ TRANS "Six-speed automatic transmission ECU; also owns vehicle speed (vcar trans).";
+CM_ BO_ 192 "Sent every 20 ms.";
+CM_ BO_ 196 "Sent every 20 ms.";
+CM_ BO_ 200 "Sent every 10 ms.";
+CM_ BO_ 416 "Sent every 20 ms.";
+CM_ BU_ ABS "ABS ECU: wheel speeds, anti-lock brake modulation and yaw rate; also simulates the wheels, tires and cornering (vcar abs).";
+CM_ BO_ 432 "Sent every 10 ms.";
+CM_ BO_ 440 "Sent every 10 ms.";
+CM_ BO_ 448 "Sent every 10 ms.";
+CM_ BU_ WORLD "Road and track simulator: the environment model of a test rig. Optional; without it the road is dry, flat tarmac.";
+CM_ BO_ 768 "Sent every 20 ms, when a world simulator is on the bus.";
+CM_ SG_ 440 ScrubForce "Tire scrub: the force cornering takes off the car's speed.";
+CM_ SG_ 768 SurfaceGripFL "Grip of the road under the wheel as a share of dry tarmac's: 1.00 dry, about 0.5 wet or grass.";
+CM_ SG_ 768 RollingResistance "Rolling resistance coefficient: 0.012 on tarmac, about 0.08 on grass.";
+CM_ SG_ 768 DragFactor "Air drag as a share of still air's: below 1 in another car's slipstream.";
+CM_ SG_ 768 RoadGrade "Rise over run, positive uphill.";
+CM_ SG_ 196 SteeringAngle "Steering wheel angle, positive to the left; 15:1 to the road wheels.";
+CM_ SG_ 448 YawRate "Positive turning left (counterclockwise seen from above).";
+CM_ SG_ 448 LateralAccel "Positive to the left.";
+CM_ SG_ 448 Understeer "The front tires can't hold the turn the steering asks for, as with locked fronts.";
+CM_ SG_ 448 SteeringTimeout "No STEERING frame for 250 ms; the ABS ECU treats the wheels as pointing straight ahead.";
+CM_ SG_ 440 BrakeForce "Force the tires put on the road; the transmission ECU decelerates the car by it.";
+CM_ SG_ 440 AbsFault "ABS is off: a wheel speed sensor failed, or there is no vehicle speed (TRANS_STATUS) to compare with.";
+CM_ SG_ 200 LimpMode "Set at 115 degC coolant, cleared below 100 degC; throttle is capped at 30 % meanwhile.";
+CM_ SG_ 200 PedalTimeout "No PEDALS frame for 250 ms; the engine treats the throttle as released.";
+CM_ SG_ 416 EngineTimeout "No ENGINE_STATUS frame for 250 ms; the transmission treats engine torque as zero.";
+
+VAL_ 192 DriveSelected 0 "N" 1 "D" ;
+VAL_ 416 Gear 0 "N" 1 "1st" 2 "2nd" 3 "3rd" 4 "4th" 5 "5th" 6 "6th" ;
