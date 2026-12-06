@@ -7984,6 +7984,76 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/LagNCrash">
+     LagNCrash
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/LagNCrash/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3165/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/LakeCTF">
+     LakeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/LakeCTF/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2944/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LakeCTF/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2502/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LakeCTF/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2069/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LakeCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1728/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="6">
     <a href="ctfs/LexingtonInformaticsTournament">
      LexingtonInformaticsTournament
@@ -8073,76 +8143,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3280/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/LagNCrash">
-     LagNCrash
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/LagNCrash/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3165/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/LakeCTF">
-     LakeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/LakeCTF/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2944/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LakeCTF/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2502/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LakeCTF/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2069/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LakeCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1728/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
