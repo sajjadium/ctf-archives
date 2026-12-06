@@ -14423,6 +14423,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/X3CTF">
+     X3CTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/X3CTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2467/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/XCTF-DubheCTF">
      XCTF-DubheCTF
     </a>
@@ -16163,23 +16180,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1373/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/x3CTF">
-     x3CTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/x3CTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2467/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
