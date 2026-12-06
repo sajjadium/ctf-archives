@@ -12377,12 +12377,12 @@
   </tr>
   <tr>
    <td rowspan="4">
-    <a href="ctfs/TU">
-     TU
+    <a href="ctfs/TUCTF">
+     TUCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/TU/2024">
+    <a href="ctfs/TUCTF/2024">
      2024
     </a>
    </td>
@@ -12394,7 +12394,7 @@
   </tr>
   <tr>
    <td>
-    <a href="ctfs/TU/2023">
+    <a href="ctfs/TUCTF/2023">
      2023
     </a>
    </td>
@@ -12406,7 +12406,7 @@
   </tr>
   <tr>
    <td>
-    <a href="ctfs/TU/2022">
+    <a href="ctfs/TUCTF/2022">
      2022
     </a>
    </td>
@@ -12418,7 +12418,7 @@
   </tr>
   <tr>
    <td>
-    <a href="ctfs/TU/2018">
+    <a href="ctfs/TUCTF/2018">
      2018
     </a>
    </td>
