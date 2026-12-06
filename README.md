@@ -8001,11 +8001,23 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="4">
+   <td rowspan="5">
     <a href="ctfs/LakeCTF">
      LakeCTF
     </a>
    </td>
+   <td>
+    <a href="ctfs/LakeCTF/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3474/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td>
     <a href="ctfs/LakeCTF/2025/Quals">
      2025 Quals

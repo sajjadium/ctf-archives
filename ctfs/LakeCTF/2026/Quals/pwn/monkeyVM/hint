@@ -1,0 +1,12 @@
+# NOTE: aslr is enabled
+56f3c000-56f5e000 rw-p 00000000 00:00 0                                  [heap]
+f7f1b000-f7f1e000 rw-s 00000000 00:01 30015                              /dev/zero (deleted)
+f7f1e000-f7f22000 r--p 00000000 00:00 0                                  [vvar]
+f7f22000-f7f24000 r-xp 00000000 00:00 0                                  [vdso]
+f7f24000-f7f27000 r--p 00000000 08:01 2409849                            /srv/app/run
+f7f27000-f7f8f000 r-xp 00003000 08:01 2409849                            /srv/app/run
+f7f8f000-f7fbe000 r--p 0006b000 08:01 2409849                            /srv/app/run
+f7fbe000-f7fc2000 rw-p 00099000 08:01 2409849                            /srv/app/run
+f7fc2000-f7fd7000 rw-p 00000000 00:00 0
+ffa82000-ffaa3000 rw-p 00000000 00:00 0                                  [stack]
+
