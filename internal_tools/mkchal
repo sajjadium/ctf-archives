@@ -23,7 +23,7 @@ def is_valid(line):
   if line.strip().lower().startswith('files: '):
     return False
 
-  if line.strip().lower() in ['labels:', 'none', 'resolution:', 'unresolved', 'open']:
+  if line.strip().lower() in ['labels:', 'none', 'resolution:', 'unresolved', 'open', 'submit flag', 'start instance', 'obtain a challenge instance', 'view attachments', 'view files attached to this challenge']:
     return False
 
   if line.strip().lower() == '◈ max · ultracode · /effort':

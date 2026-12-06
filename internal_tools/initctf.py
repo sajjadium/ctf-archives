@@ -51,7 +51,7 @@ if __name__ == '__main__':
       break
     if re.fullmatch(r'q\d', t.lower()):
       break
-    ctf_name += t[0].upper() + t[1:]
+    ctf_name += t
 
   for meta in soup.find_all('meta'):
     if meta.get('property') != 'og:url':
