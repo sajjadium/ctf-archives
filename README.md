@@ -14440,12 +14440,12 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/X3CTF">
-     X3CTF
+    <a href="ctfs/x3CTF">
+     x3CTF
     </a>
    </td>
    <td>
-    <a href="ctfs/X3CTF/2026">
+    <a href="ctfs/x3CTF/2026">
      2026
     </a>
    </td>
@@ -14457,7 +14457,7 @@
   </tr>
   <tr>
    <td>
-    <a href="ctfs/X3CTF/2025">
+    <a href="ctfs/x3CTF/2025">
      2025
     </a>
    </td>
