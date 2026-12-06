@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+# Golem VM v0 -- tiny stack machine
+PROG=bytes.fromhex("10202000214a3021003140022001210c30210d3140672002217730211a314054200321673021273140432004216e30213431403d200521af3021413140e02006219930214e3140432007216e30215b3140b8200821b0302168314045200921ee302175314026200a211f3021823140ef200b210530218f3140ff200c21b530219c314077200d21963021a931408e200e21913021b6314084200f21f63021c33140442010213c3021d0314024201121cc3021dd3140d5201221f13021ea31406f201321583021f73140fe2014214130210431403c2015219a3021113140bb2016214530211e31404e2017217830212b3140522018215430213831406a20192163302145314095201a2131302152314054201b214030215f314083201c212430216c3140e7201d212730217931408f201e212c3021863140de201f213c3021933140d4ff")
+def run(key):
+    st=[];pc=0;ok=True
+    while True:
+        op=PROG[pc];pc+=1
+        if op==0x10:
+            if len(key)!=PROG[pc]: return False
+            pc+=1
+        elif op==0x20: st.append(key[PROG[pc]]);pc+=1
+        elif op==0x21: st.append(PROG[pc]);pc+=1
+        elif op==0x30: b=st.pop();a=st.pop();st.append(a^b)
+        elif op==0x31: b=st.pop();a=st.pop();st.append((a+b)&0xFF)
+        elif op==0x40: ok&=(st.pop()==PROG[pc]);pc+=1
+        elif op==0xFF: return ok
+if __name__=="__main__":
+    k=input("key: ").strip().encode()
+    print("GOLEM AWAKE" if run(k) else "golem sleeps")

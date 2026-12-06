@@ -1,0 +1,1678 @@
+{
+  "puzzle": "Hold the Onions!",
+  "rules": "Filter tickets where has_onions is False, cheese is in ['Cheez Whiz', 'American', 'Provolone'], and crc16_hqx matches binascii.crc_hqx(f'{line_seq}|{has_onions}|{cheese}|{grill_code}'.encode(), 0xFFFF). Sort valid tickets by line_seq ascending and XOR grill_code with SHA256(f'VIP-GRILL-{line_seq}-{cheese}')[0].",
+  "tickets": [
+    {
+      "ticket_id": "PF-99426",
+      "line_seq": 3,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 178,
+      "crc16_hqx": 50830
+    },
+    {
+      "ticket_id": "PF-30859",
+      "line_seq": 28,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 111,
+      "crc16_hqx": 52400
+    },
+    {
+      "ticket_id": "PF-32061",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 67,
+      "crc16_hqx": 20775
+    },
+    {
+      "ticket_id": "PF-22764",
+      "line_seq": 7,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 135,
+      "crc16_hqx": 1542
+    },
+    {
+      "ticket_id": "PF-18055",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 5,
+      "crc16_hqx": 52444
+    },
+    {
+      "ticket_id": "PF-75272",
+      "line_seq": 7,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 157,
+      "crc16_hqx": 626
+    },
+    {
+      "ticket_id": "PF-39257",
+      "line_seq": 29,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 53,
+      "crc16_hqx": 19621
+    },
+    {
+      "ticket_id": "PF-61313",
+      "line_seq": 6,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 75,
+      "crc16_hqx": 50670
+    },
+    {
+      "ticket_id": "PF-66722",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 208,
+      "crc16_hqx": 1514
+    },
+    {
+      "ticket_id": "PF-76112",
+      "line_seq": 26,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 93,
+      "crc16_hqx": 63507
+    },
+    {
+      "ticket_id": "PF-90594",
+      "line_seq": 28,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 63,
+      "crc16_hqx": 62152
+    },
+    {
+      "ticket_id": "PF-22733",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 115,
+      "crc16_hqx": 54471
+    },
+    {
+      "ticket_id": "PF-54351",
+      "line_seq": 12,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 238,
+      "crc16_hqx": 41080
+    },
+    {
+      "ticket_id": "PF-33043",
+      "line_seq": 26,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 50,
+      "crc16_hqx": 5778
+    },
+    {
+      "ticket_id": "PF-52891",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 69,
+      "crc16_hqx": 61304
+    },
+    {
+      "ticket_id": "PF-61297",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 83,
+      "crc16_hqx": 10099
+    },
+    {
+      "ticket_id": "PF-88028",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 15,
+      "crc16_hqx": 35067
+    },
+    {
+      "ticket_id": "PF-77353",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 186,
+      "crc16_hqx": 37888
+    },
+    {
+      "ticket_id": "PF-74576",
+      "line_seq": 24,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 103,
+      "crc16_hqx": 30478
+    },
+    {
+      "ticket_id": "PF-47795",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 149,
+      "crc16_hqx": 39382
+    },
+    {
+      "ticket_id": "PF-96916",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 127,
+      "crc16_hqx": 41035
+    },
+    {
+      "ticket_id": "PF-65843",
+      "line_seq": 11,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 227,
+      "crc16_hqx": 7632
+    },
+    {
+      "ticket_id": "PF-91712",
+      "line_seq": 5,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 67,
+      "crc16_hqx": 65267
+    },
+    {
+      "ticket_id": "PF-49465",
+      "line_seq": 20,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 28,
+      "crc16_hqx": 62233
+    },
+    {
+      "ticket_id": "PF-23025",
+      "line_seq": 26,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 231,
+      "crc16_hqx": 15980
+    },
+    {
+      "ticket_id": "PF-99474",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 154,
+      "crc16_hqx": 35054
+    },
+    {
+      "ticket_id": "PF-86503",
+      "line_seq": 18,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 235,
+      "crc16_hqx": 63976
+    },
+    {
+      "ticket_id": "PF-91694",
+      "line_seq": 11,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 202,
+      "crc16_hqx": 11031
+    },
+    {
+      "ticket_id": "PF-59209",
+      "line_seq": 27,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 97,
+      "crc16_hqx": 38866
+    },
+    {
+      "ticket_id": "PF-29839",
+      "line_seq": 7,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 55,
+      "crc16_hqx": 44492
+    },
+    {
+      "ticket_id": "PF-64554",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 55,
+      "crc16_hqx": 31655
+    },
+    {
+      "ticket_id": "PF-50302",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 228,
+      "crc16_hqx": 42911
+    },
+    {
+      "ticket_id": "PF-98601",
+      "line_seq": 21,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 195,
+      "crc16_hqx": 7965
+    },
+    {
+      "ticket_id": "PF-58307",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 159,
+      "crc16_hqx": 60836
+    },
+    {
+      "ticket_id": "PF-95103",
+      "line_seq": 15,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 112,
+      "crc16_hqx": 12721
+    },
+    {
+      "ticket_id": "PF-34980",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 216,
+      "crc16_hqx": 14125
+    },
+    {
+      "ticket_id": "PF-87744",
+      "line_seq": 6,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 5,
+      "crc16_hqx": 44185
+    },
+    {
+      "ticket_id": "PF-26734",
+      "line_seq": 12,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 110,
+      "crc16_hqx": 4916
+    },
+    {
+      "ticket_id": "PF-55063",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 11,
+      "crc16_hqx": 28487
+    },
+    {
+      "ticket_id": "PF-23607",
+      "line_seq": 28,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 106,
+      "crc16_hqx": 36710
+    },
+    {
+      "ticket_id": "PF-95478",
+      "line_seq": 10,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 88,
+      "crc16_hqx": 49308
+    },
+    {
+      "ticket_id": "PF-24725",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 143,
+      "crc16_hqx": 2793
+    },
+    {
+      "ticket_id": "PF-60684",
+      "line_seq": 10,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 151,
+      "crc16_hqx": 31082
+    },
+    {
+      "ticket_id": "PF-61116",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 216,
+      "crc16_hqx": 26296
+    },
+    {
+      "ticket_id": "PF-16792",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 0,
+      "crc16_hqx": 7364
+    },
+    {
+      "ticket_id": "PF-25770",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 95,
+      "crc16_hqx": 64917
+    },
+    {
+      "ticket_id": "PF-13303",
+      "line_seq": 15,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 125,
+      "crc16_hqx": 3149
+    },
+    {
+      "ticket_id": "PF-51148",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 233,
+      "crc16_hqx": 40637
+    },
+    {
+      "ticket_id": "PF-11147",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 186,
+      "crc16_hqx": 33214
+    },
+    {
+      "ticket_id": "PF-93263",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 186,
+      "crc16_hqx": 34615
+    },
+    {
+      "ticket_id": "PF-92773",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 196,
+      "crc16_hqx": 2664
+    },
+    {
+      "ticket_id": "PF-15660",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 70,
+      "crc16_hqx": 21509
+    },
+    {
+      "ticket_id": "PF-78645",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 252,
+      "crc16_hqx": 59072
+    },
+    {
+      "ticket_id": "PF-63967",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 5,
+      "crc16_hqx": 60274
+    },
+    {
+      "ticket_id": "PF-89066",
+      "line_seq": 3,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 109,
+      "crc16_hqx": 15418
+    },
+    {
+      "ticket_id": "PF-72506",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 35,
+      "crc16_hqx": 8119
+    },
+    {
+      "ticket_id": "PF-12227",
+      "line_seq": 3,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 70,
+      "crc16_hqx": 48577
+    },
+    {
+      "ticket_id": "PF-94558",
+      "line_seq": 28,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 236,
+      "crc16_hqx": 11828
+    },
+    {
+      "ticket_id": "PF-58935",
+      "line_seq": 6,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 185,
+      "crc16_hqx": 52233
+    },
+    {
+      "ticket_id": "PF-58746",
+      "line_seq": 4,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 222,
+      "crc16_hqx": 27715
+    },
+    {
+      "ticket_id": "PF-15992",
+      "line_seq": 12,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 234,
+      "crc16_hqx": 54760
+    },
+    {
+      "ticket_id": "PF-92305",
+      "line_seq": 29,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 74,
+      "crc16_hqx": 33965
+    },
+    {
+      "ticket_id": "PF-48529",
+      "line_seq": 29,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 231,
+      "crc16_hqx": 41964
+    },
+    {
+      "ticket_id": "PF-37207",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 162,
+      "crc16_hqx": 59131
+    },
+    {
+      "ticket_id": "PF-76930",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 81,
+      "crc16_hqx": 19649
+    },
+    {
+      "ticket_id": "PF-97507",
+      "line_seq": 4,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 15,
+      "crc16_hqx": 46871
+    },
+    {
+      "ticket_id": "PF-76427",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 131,
+      "crc16_hqx": 25375
+    },
+    {
+      "ticket_id": "PF-41340",
+      "line_seq": 29,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 181,
+      "crc16_hqx": 1382
+    },
+    {
+      "ticket_id": "PF-23781",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 226,
+      "crc16_hqx": 52262
+    },
+    {
+      "ticket_id": "PF-77105",
+      "line_seq": 24,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 222,
+      "crc16_hqx": 22658
+    },
+    {
+      "ticket_id": "PF-38586",
+      "line_seq": 13,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 40,
+      "crc16_hqx": 60790
+    },
+    {
+      "ticket_id": "PF-12086",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 100,
+      "crc16_hqx": 50235
+    },
+    {
+      "ticket_id": "PF-57237",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 161,
+      "crc16_hqx": 6028
+    },
+    {
+      "ticket_id": "PF-99771",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 136,
+      "crc16_hqx": 50829
+    },
+    {
+      "ticket_id": "PF-27329",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 150,
+      "crc16_hqx": 553
+    },
+    {
+      "ticket_id": "PF-95517",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 175,
+      "crc16_hqx": 19068
+    },
+    {
+      "ticket_id": "PF-33706",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 174,
+      "crc16_hqx": 52244
+    },
+    {
+      "ticket_id": "PF-93756",
+      "line_seq": 28,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 7,
+      "crc16_hqx": 7331
+    },
+    {
+      "ticket_id": "PF-90046",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 151,
+      "crc16_hqx": 33594
+    },
+    {
+      "ticket_id": "PF-71980",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 171,
+      "crc16_hqx": 44387
+    },
+    {
+      "ticket_id": "PF-71698",
+      "line_seq": 27,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 151,
+      "crc16_hqx": 39168
+    },
+    {
+      "ticket_id": "PF-72098",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 88,
+      "crc16_hqx": 56406
+    },
+    {
+      "ticket_id": "PF-62476",
+      "line_seq": 5,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 241,
+      "crc16_hqx": 30973
+    },
+    {
+      "ticket_id": "PF-24995",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 103,
+      "crc16_hqx": 37932
+    },
+    {
+      "ticket_id": "PF-43328",
+      "line_seq": 22,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 199,
+      "crc16_hqx": 19147
+    },
+    {
+      "ticket_id": "PF-99711",
+      "line_seq": 23,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 241,
+      "crc16_hqx": 9594
+    },
+    {
+      "ticket_id": "PF-70888",
+      "line_seq": 4,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 163,
+      "crc16_hqx": 43027
+    },
+    {
+      "ticket_id": "PF-52721",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 107,
+      "crc16_hqx": 50611
+    },
+    {
+      "ticket_id": "PF-12151",
+      "line_seq": 28,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 194,
+      "crc16_hqx": 51893
+    },
+    {
+      "ticket_id": "PF-12813",
+      "line_seq": 8,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 48,
+      "crc16_hqx": 17375
+    },
+    {
+      "ticket_id": "PF-10801",
+      "line_seq": 2,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 197,
+      "crc16_hqx": 61197
+    },
+    {
+      "ticket_id": "PF-29991",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 33,
+      "crc16_hqx": 25516
+    },
+    {
+      "ticket_id": "PF-58468",
+      "line_seq": 6,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 12,
+      "crc16_hqx": 23342
+    },
+    {
+      "ticket_id": "PF-23155",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 244,
+      "crc16_hqx": 4122
+    },
+    {
+      "ticket_id": "PF-32970",
+      "line_seq": 10,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 140,
+      "crc16_hqx": 51404
+    },
+    {
+      "ticket_id": "PF-69677",
+      "line_seq": 29,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 68,
+      "crc16_hqx": 43961
+    },
+    {
+      "ticket_id": "PF-70809",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 164,
+      "crc16_hqx": 33523
+    },
+    {
+      "ticket_id": "PF-90335",
+      "line_seq": 27,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 144,
+      "crc16_hqx": 9709
+    },
+    {
+      "ticket_id": "PF-94304",
+      "line_seq": 12,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 234,
+      "crc16_hqx": 27778
+    },
+    {
+      "ticket_id": "PF-30437",
+      "line_seq": 16,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 137,
+      "crc16_hqx": 44982
+    },
+    {
+      "ticket_id": "PF-62795",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 90,
+      "crc16_hqx": 8712
+    },
+    {
+      "ticket_id": "PF-65009",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 73,
+      "crc16_hqx": 26204
+    },
+    {
+      "ticket_id": "PF-95651",
+      "line_seq": 14,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 37,
+      "crc16_hqx": 35077
+    },
+    {
+      "ticket_id": "PF-99873",
+      "line_seq": 15,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 46,
+      "crc16_hqx": 27056
+    },
+    {
+      "ticket_id": "PF-21768",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 24,
+      "crc16_hqx": 8350
+    },
+    {
+      "ticket_id": "PF-26982",
+      "line_seq": 12,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 168,
+      "crc16_hqx": 44990
+    },
+    {
+      "ticket_id": "PF-47285",
+      "line_seq": 18,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 222,
+      "crc16_hqx": 17484
+    },
+    {
+      "ticket_id": "PF-18627",
+      "line_seq": 27,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 153,
+      "crc16_hqx": 56470
+    },
+    {
+      "ticket_id": "PF-81846",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 112,
+      "crc16_hqx": 23126
+    },
+    {
+      "ticket_id": "PF-43835",
+      "line_seq": 24,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 175,
+      "crc16_hqx": 43056
+    },
+    {
+      "ticket_id": "PF-47095",
+      "line_seq": 20,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 96,
+      "crc16_hqx": 55649
+    },
+    {
+      "ticket_id": "PF-26310",
+      "line_seq": 16,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 81,
+      "crc16_hqx": 169
+    },
+    {
+      "ticket_id": "PF-78861",
+      "line_seq": 2,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 17,
+      "crc16_hqx": 29700
+    },
+    {
+      "ticket_id": "PF-12843",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "Cheddar",
+      "grill_code": 59,
+      "crc16_hqx": 6820
+    },
+    {
+      "ticket_id": "PF-88498",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 119,
+      "crc16_hqx": 21744
+    },
+    {
+      "ticket_id": "PF-17245",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 82,
+      "crc16_hqx": 48627
+    },
+    {
+      "ticket_id": "PF-82025",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 141,
+      "crc16_hqx": 8961
+    },
+    {
+      "ticket_id": "PF-24553",
+      "line_seq": 2,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 192,
+      "crc16_hqx": 42487
+    },
+    {
+      "ticket_id": "PF-26144",
+      "line_seq": 10,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 187,
+      "crc16_hqx": 46071
+    },
+    {
+      "ticket_id": "PF-48274",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 236,
+      "crc16_hqx": 9183
+    },
+    {
+      "ticket_id": "PF-87339",
+      "line_seq": 7,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 56,
+      "crc16_hqx": 49027
+    },
+    {
+      "ticket_id": "PF-75521",
+      "line_seq": 20,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 119,
+      "crc16_hqx": 42594
+    },
+    {
+      "ticket_id": "PF-51621",
+      "line_seq": 4,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 29,
+      "crc16_hqx": 9160
+    },
+    {
+      "ticket_id": "PF-68993",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 193,
+      "crc16_hqx": 63252
+    },
+    {
+      "ticket_id": "PF-64038",
+      "line_seq": 8,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 175,
+      "crc16_hqx": 33444
+    },
+    {
+      "ticket_id": "PF-91082",
+      "line_seq": 12,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 221,
+      "crc16_hqx": 2783
+    },
+    {
+      "ticket_id": "PF-48330",
+      "line_seq": 5,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 160,
+      "crc16_hqx": 61342
+    },
+    {
+      "ticket_id": "PF-70508",
+      "line_seq": 14,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 132,
+      "crc16_hqx": 45332
+    },
+    {
+      "ticket_id": "PF-99458",
+      "line_seq": 24,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 58,
+      "crc16_hqx": 50365
+    },
+    {
+      "ticket_id": "PF-76151",
+      "line_seq": 15,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 130,
+      "crc16_hqx": 14108
+    },
+    {
+      "ticket_id": "PF-60415",
+      "line_seq": 2,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 255,
+      "crc16_hqx": 54130
+    },
+    {
+      "ticket_id": "PF-14881",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 223,
+      "crc16_hqx": 59901
+    },
+    {
+      "ticket_id": "PF-60854",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 169,
+      "crc16_hqx": 6569
+    },
+    {
+      "ticket_id": "PF-83298",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 241,
+      "crc16_hqx": 60341
+    },
+    {
+      "ticket_id": "PF-16365",
+      "line_seq": 10,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 11,
+      "crc16_hqx": 22872
+    },
+    {
+      "ticket_id": "PF-52941",
+      "line_seq": 5,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 103,
+      "crc16_hqx": 8410
+    },
+    {
+      "ticket_id": "PF-51182",
+      "line_seq": 1,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 1,
+      "crc16_hqx": 15401
+    },
+    {
+      "ticket_id": "PF-97505",
+      "line_seq": 26,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 152,
+      "crc16_hqx": 54739
+    },
+    {
+      "ticket_id": "PF-66691",
+      "line_seq": 17,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 212,
+      "crc16_hqx": 64550
+    },
+    {
+      "ticket_id": "PF-13196",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 0,
+      "crc16_hqx": 32730
+    },
+    {
+      "ticket_id": "PF-66999",
+      "line_seq": 7,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 79,
+      "crc16_hqx": 56399
+    },
+    {
+      "ticket_id": "PF-43541",
+      "line_seq": 25,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 19,
+      "crc16_hqx": 14719
+    },
+    {
+      "ticket_id": "PF-46101",
+      "line_seq": 11,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 201,
+      "crc16_hqx": 7028
+    },
+    {
+      "ticket_id": "PF-10104",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 174,
+      "crc16_hqx": 64309
+    },
+    {
+      "ticket_id": "PF-40772",
+      "line_seq": 23,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 167,
+      "crc16_hqx": 38060
+    },
+    {
+      "ticket_id": "PF-82015",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 62,
+      "crc16_hqx": 6963
+    },
+    {
+      "ticket_id": "PF-97678",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 99,
+      "crc16_hqx": 23205
+    },
+    {
+      "ticket_id": "PF-11238",
+      "line_seq": 16,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 100,
+      "crc16_hqx": 26650
+    },
+    {
+      "ticket_id": "PF-77509",
+      "line_seq": 16,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 77,
+      "crc16_hqx": 24258
+    },
+    {
+      "ticket_id": "PF-59013",
+      "line_seq": 20,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 112,
+      "crc16_hqx": 21557
+    },
+    {
+      "ticket_id": "PF-37145",
+      "line_seq": 10,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 199,
+      "crc16_hqx": 48399
+    },
+    {
+      "ticket_id": "PF-13220",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 113,
+      "crc16_hqx": 56262
+    },
+    {
+      "ticket_id": "PF-47037",
+      "line_seq": 17,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 218,
+      "crc16_hqx": 47749
+    },
+    {
+      "ticket_id": "PF-22590",
+      "line_seq": 2,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 123,
+      "crc16_hqx": 52897
+    },
+    {
+      "ticket_id": "PF-63699",
+      "line_seq": 2,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 246,
+      "crc16_hqx": 9027
+    },
+    {
+      "ticket_id": "PF-40273",
+      "line_seq": 22,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 254,
+      "crc16_hqx": 14985
+    },
+    {
+      "ticket_id": "PF-73634",
+      "line_seq": 15,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 201,
+      "crc16_hqx": 29063
+    },
+    {
+      "ticket_id": "PF-15323",
+      "line_seq": 12,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 27,
+      "crc16_hqx": 38438
+    },
+    {
+      "ticket_id": "PF-93365",
+      "line_seq": 5,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 39,
+      "crc16_hqx": 12135
+    },
+    {
+      "ticket_id": "PF-91100",
+      "line_seq": 10,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 209,
+      "crc16_hqx": 52337
+    },
+    {
+      "ticket_id": "PF-12355",
+      "line_seq": 16,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 101,
+      "crc16_hqx": 21636
+    },
+    {
+      "ticket_id": "PF-62151",
+      "line_seq": 27,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 116,
+      "crc16_hqx": 9507
+    },
+    {
+      "ticket_id": "PF-31916",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 220,
+      "crc16_hqx": 53488
+    },
+    {
+      "ticket_id": "PF-19131",
+      "line_seq": 6,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 211,
+      "crc16_hqx": 57285
+    },
+    {
+      "ticket_id": "PF-96662",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 58,
+      "crc16_hqx": 15660
+    },
+    {
+      "ticket_id": "PF-85155",
+      "line_seq": 14,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 196,
+      "crc16_hqx": 54631
+    },
+    {
+      "ticket_id": "PF-37808",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 147,
+      "crc16_hqx": 36474
+    },
+    {
+      "ticket_id": "PF-97856",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 41,
+      "crc16_hqx": 327
+    },
+    {
+      "ticket_id": "PF-43864",
+      "line_seq": 7,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 119,
+      "crc16_hqx": 2074
+    },
+    {
+      "ticket_id": "PF-63991",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 1,
+      "crc16_hqx": 18293
+    },
+    {
+      "ticket_id": "PF-10921",
+      "line_seq": 15,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 47,
+      "crc16_hqx": 9492
+    },
+    {
+      "ticket_id": "PF-93739",
+      "line_seq": 4,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 13,
+      "crc16_hqx": 63984
+    },
+    {
+      "ticket_id": "PF-16015",
+      "line_seq": 9,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 162,
+      "crc16_hqx": 5252
+    },
+    {
+      "ticket_id": "PF-42138",
+      "line_seq": 23,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 126,
+      "crc16_hqx": 17956
+    },
+    {
+      "ticket_id": "PF-54297",
+      "line_seq": 19,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 74,
+      "crc16_hqx": 33883
+    },
+    {
+      "ticket_id": "PF-26321",
+      "line_seq": 8,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 130,
+      "crc16_hqx": 41757
+    },
+    {
+      "ticket_id": "PF-42062",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 94,
+      "crc16_hqx": 45803
+    },
+    {
+      "ticket_id": "PF-94191",
+      "line_seq": 26,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 202,
+      "crc16_hqx": 20626
+    },
+    {
+      "ticket_id": "PF-28640",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 155,
+      "crc16_hqx": 15530
+    },
+    {
+      "ticket_id": "PF-11733",
+      "line_seq": 20,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 5,
+      "crc16_hqx": 29315
+    },
+    {
+      "ticket_id": "PF-58055",
+      "line_seq": 13,
+      "has_onions": true,
+      "cheese": "Provolone",
+      "grill_code": 170,
+      "crc16_hqx": 7863
+    },
+    {
+      "ticket_id": "PF-10789",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 99,
+      "crc16_hqx": 15763
+    },
+    {
+      "ticket_id": "PF-56515",
+      "line_seq": 9,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 108,
+      "crc16_hqx": 8040
+    },
+    {
+      "ticket_id": "PF-63155",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 130,
+      "crc16_hqx": 30983
+    },
+    {
+      "ticket_id": "PF-95150",
+      "line_seq": 11,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 142,
+      "crc16_hqx": 63596
+    },
+    {
+      "ticket_id": "PF-34053",
+      "line_seq": 24,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 172,
+      "crc16_hqx": 65063
+    },
+    {
+      "ticket_id": "PF-31747",
+      "line_seq": 13,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 92,
+      "crc16_hqx": 59911
+    },
+    {
+      "ticket_id": "PF-52713",
+      "line_seq": 12,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 78,
+      "crc16_hqx": 46282
+    },
+    {
+      "ticket_id": "PF-20742",
+      "line_seq": 2,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 40,
+      "crc16_hqx": 18955
+    },
+    {
+      "ticket_id": "PF-86879",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 189,
+      "crc16_hqx": 29855
+    },
+    {
+      "ticket_id": "PF-17914",
+      "line_seq": 15,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 92,
+      "crc16_hqx": 57324
+    },
+    {
+      "ticket_id": "PF-81308",
+      "line_seq": 4,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 135,
+      "crc16_hqx": 59053
+    },
+    {
+      "ticket_id": "PF-11892",
+      "line_seq": 6,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 171,
+      "crc16_hqx": 57165
+    },
+    {
+      "ticket_id": "PF-66108",
+      "line_seq": 3,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 123,
+      "crc16_hqx": 42041
+    },
+    {
+      "ticket_id": "PF-75733",
+      "line_seq": 14,
+      "has_onions": true,
+      "cheese": "Cheez Whiz",
+      "grill_code": 95,
+      "crc16_hqx": 18105
+    },
+    {
+      "ticket_id": "PF-39295",
+      "line_seq": 14,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 166,
+      "crc16_hqx": 36320
+    },
+    {
+      "ticket_id": "PF-68310",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 15,
+      "crc16_hqx": 20102
+    },
+    {
+      "ticket_id": "PF-14523",
+      "line_seq": 17,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 94,
+      "crc16_hqx": 51594
+    },
+    {
+      "ticket_id": "PF-34471",
+      "line_seq": 16,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 35,
+      "crc16_hqx": 52985
+    },
+    {
+      "ticket_id": "PF-96587",
+      "line_seq": 9,
+      "has_onions": false,
+      "cheese": "Provolone",
+      "grill_code": 196,
+      "crc16_hqx": 61940
+    },
+    {
+      "ticket_id": "PF-24853",
+      "line_seq": 21,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 151,
+      "crc16_hqx": 13755
+    },
+    {
+      "ticket_id": "PF-87006",
+      "line_seq": 16,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 227,
+      "crc16_hqx": 36116
+    },
+    {
+      "ticket_id": "PF-29496",
+      "line_seq": 19,
+      "has_onions": false,
+      "cheese": "Swiss",
+      "grill_code": 60,
+      "crc16_hqx": 6323
+    },
+    {
+      "ticket_id": "PF-28642",
+      "line_seq": 25,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 145,
+      "crc16_hqx": 4542
+    },
+    {
+      "ticket_id": "PF-84514",
+      "line_seq": 28,
+      "has_onions": false,
+      "cheese": "Brie",
+      "grill_code": 193,
+      "crc16_hqx": 57569
+    },
+    {
+      "ticket_id": "PF-21239",
+      "line_seq": 6,
+      "has_onions": false,
+      "cheese": "American",
+      "grill_code": 142,
+      "crc16_hqx": 32724
+    },
+    {
+      "ticket_id": "PF-22438",
+      "line_seq": 10,
+      "has_onions": true,
+      "cheese": "American",
+      "grill_code": 170,
+      "crc16_hqx": 5517
+    },
+    {
+      "ticket_id": "PF-42852",
+      "line_seq": 24,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 142,
+      "crc16_hqx": 3201
+    },
+    {
+      "ticket_id": "PF-93107",
+      "line_seq": 18,
+      "has_onions": false,
+      "cheese": "Cheez Whiz",
+      "grill_code": 55,
+      "crc16_hqx": 23368
+    }
+  ]
+}

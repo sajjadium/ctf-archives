@@ -6721,6 +6721,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/HumanVsMachine">
+     HumanVsMachine
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HumanVsMachine/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3519/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/ICHSA">
      ICHSA
     </a>
