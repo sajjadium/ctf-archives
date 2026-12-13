@@ -3525,8 +3525,15 @@
     </a>
    </td>
    <td>
+    <a href="https://ctftime.org/event/3369/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
     <a href="ctfs/cruXipher/2024">
-     2024
+     2026
     </a>
    </td>
    <td>
