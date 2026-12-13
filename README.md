@@ -14,6 +14,103 @@
  </thead>
  <tbody>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/kksctf">
+     #kksctf
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/kksctf/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1112/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/kksctf/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/874/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/StarCTF">
+     *CTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/StarCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2045/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/StarCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1609/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/StarCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1242/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/StarCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/778/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/StarCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/614/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/StarCTF/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/07CTF">
      07CTF
@@ -257,35 +354,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/24hCTF">
-     24hCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/24hCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2310/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/24hCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1968/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="3">
     <a href="ctfs/1337UP">
      1337UP
@@ -339,6 +407,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2639/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/24hCTF">
+     24hCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/24hCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2310/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/24hCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1968/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -413,6 +510,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/AccessDenied">
+     AccessDenied
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AccessDenied/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1652/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/ADDA">
      ADDA
     </a>
@@ -424,6 +538,76 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1736/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/Aero">
+     Aero
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Aero/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1659/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Aero/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1224/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Aero/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/772/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/AfricabattleCTF">
+     AfricabattleCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AfricabattleCTF/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2531/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/AfricabattleCTF/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2024/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -447,6 +631,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/AirOverflow">
+     AirOverflow
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AirOverflow/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2360/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/AITU">
      AITU
     </a>
@@ -458,6 +659,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3204/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Akasec">
+     Akasec
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Akasec/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2222/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -492,6 +710,228 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/AlpacaHack">
+     AlpacaHack
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AlpacaHack/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/ctf/2633" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/AlpacaHack/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/ctf/1163" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/AmateursCTF">
+     AmateursCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AmateursCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2844/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/AmateursCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2226/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/AmateursCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1983/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="7">
+    <a href="ctfs/angstromCTF">
+     angstromCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/angstromCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2375/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1859/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1588/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1265/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/982/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/774/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/angstromCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/577/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/ApoorvCTF">
+     ApoorvCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ApoorvCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3171/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/ApoorvCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2638/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/AppSecVillage">
+     AppSecVillage (CTF)2
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AppSecVillage/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1110/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/AptosCodeCollision">
+     AptosCodeCollision
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/AptosCodeCollision/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2433/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/ARA">
      ARA
@@ -504,6 +944,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3152/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/ArabSecurityCyberWargames">
+     ArabSecurityCyberWargames
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ArabSecurityCyberWargames/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2046/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -771,277 +1228,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/AccessDenied">
-     AccessDenied
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AccessDenied/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1652/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/Aero">
-     Aero
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Aero/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1659/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Aero/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1224/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Aero/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/772/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/AfricabattleCTF">
-     AfricabattleCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AfricabattleCTF/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2531/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/AfricabattleCTF/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2024/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/AirOverflow">
-     AirOverflow
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AirOverflow/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2360/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Akasec">
-     Akasec
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Akasec/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2222/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/AlpacaHack">
-     AlpacaHack
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AlpacaHack/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/ctf/2633" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/AlpacaHack/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/ctf/1163" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/AmateursCTF">
-     AmateursCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AmateursCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2844/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/AmateursCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2226/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/AmateursCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1983/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/ApoorvCTF">
-     ApoorvCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/ApoorvCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3171/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/ApoorvCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2638/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/AppSecVillage">
-     AppSecVillage (CTF)2
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AppSecVillage/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1110/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/AptosCodeCollision">
-     AptosCodeCollision
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/AptosCodeCollision/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2433/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/ArabSecurityCyberWargames">
-     ArabSecurityCyberWargames
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/ArabSecurityCyberWargames/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2046/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/Auvergnhack">
      Auvergnhack
     </a>
@@ -1104,678 +1290,107 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="5">
-    <a href="ctfs/BCACTF">
-     BCACTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BCACTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2836/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BCACTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2274/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BCACTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1941/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BCACTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1602/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BCACTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1369/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
-    <a href="ctfs/BCTF">
-     BCTF
+    <a href="ctfs/boot2root">
+     b00t2root
     </a>
    </td>
    <td>
-    <a href="ctfs/BCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/708/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/BDSec">
-     BDSec
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BDSec/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3349/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BDSec/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2784/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BDSec/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1946/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BDSec/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1699/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/BITSCTF">
-     BITSCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BITSCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3122/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BITSCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2607/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BITSCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2235/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BKCTF">
-     BKCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BKCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3098/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BKISC">
-     BKISC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BKISC/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2927/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/BRICS+">
-     BRICS+
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BRICS+/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2389/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BRICS+/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2103/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/BSidesAhmedabad">
-     BSides Ahmedabad
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesAhmedabad/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1466/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAhmedabad/2020">
+    <a href="ctfs/boot2root/2020">
      2020
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1065/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/BSidesAlgiers">
-     BSidesAlgiers
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesBOS">
-     BSidesBOS
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesBOS/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesCanberra">
-     BSides Canberra
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesCanberra/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1314/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/BSidesDelhi">
-     BSides Delhi
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesDelhi/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1158/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesDelhi/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/700/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/BSidesDelhi/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesIndore">
-     BSides Indore
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesIndore/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2017/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/BSidesMumbai">
-     BSides Mumbai
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesMumbai/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2781/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesMumbai/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2369/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesMumbai/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1800/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesNoida">
-     BSides Noida
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesNoida/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1397/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1202/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td rowspan="7">
-    <a href="ctfs/BSidesSF">
-     BSidesSF
+    <a href="ctfs/b01lers">
+     b01lers
     </a>
    </td>
    <td>
-    <a href="ctfs/BSidesSF/2026">
+    <a href="ctfs/b01lers/2026">
      2026
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/3108/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/3153/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/BSidesSF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2357/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesSF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1932/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesSF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1666/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesSF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1299/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesSF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/977/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesSF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/753/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/BSidesSF/2019">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/BSidesTLV">
-     BSidesTLV
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesTLV/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2008/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesTLV/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1680/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesTLV/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1403/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesTLV/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1078/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BTCTF">
-     BTCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BTCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2340/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/BYUCTF">
-     BYUCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BYUCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3247/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BYUCTF/2025">
+    <a href="ctfs/b01lers/2025">
      2025
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2715/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2652/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/BYUCTF/2024">
+    <a href="ctfs/b01lers/2024">
      2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2540/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2250/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/BYUCTF/2023">
+    <a href="ctfs/b01lers/2023">
      2023
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1935/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1875/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/BYUCTF/2022">
+    <a href="ctfs/b01lers/2022">
      2022
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1660/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1583/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/b01lers/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1259/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/b01lers/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/974/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -1962,6 +1577,141 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="5">
+    <a href="ctfs/BCACTF">
+     BCACTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BCACTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2836/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BCACTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2274/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BCACTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1941/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BCACTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1602/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BCACTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1369/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BCTF">
+     BCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/708/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/BDSec">
+     BDSec
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BDSec/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3349/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BDSec/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2784/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BDSec/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1946/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BDSec/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1699/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="3">
     <a href="ctfs/Bearcat">
      Bearcat
@@ -2015,6 +1765,122 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3302/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/bi0sCTF">
+     bi0sCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/bi0sCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3480/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/bi0sCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2672/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/bi0sCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2117/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/BITSCTF">
+     BITSCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BITSCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3122/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BITSCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2607/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BITSCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2235/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BKCTF">
+     BKCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BKCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3098/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BKISC">
+     BKISC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BKISC/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2927/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2107,6 +1973,71 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2816/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/Block">
+     Block
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Block/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2517/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Block/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2111/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Block/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1756/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Block/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1496/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Block/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1174/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2344,6 +2275,35 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/BRICS+">
+     BRICS+
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BRICS+/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2389/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BRICS+/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2103/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/BroncoCTF">
      BroncoCTF
@@ -2385,6 +2345,379 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2835/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/BSidesAhmedabad">
+     BSides Ahmedabad
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesAhmedabad/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1466/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAhmedabad/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1065/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesCanberra">
+     BSides Canberra
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesCanberra/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1314/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/BSidesDelhi">
+     BSides Delhi
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesDelhi/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1158/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesDelhi/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/700/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/BSidesDelhi/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesIndore">
+     BSides Indore
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesIndore/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2017/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/BSidesMumbai">
+     BSides Mumbai
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesMumbai/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2781/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesMumbai/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2369/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesMumbai/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1800/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesNoida">
+     BSides Noida
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesNoida/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1397/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/BSidesAlgiers">
+     BSidesAlgiers
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesBOS">
+     BSidesBOS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesBOS/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="7">
+    <a href="ctfs/BSidesSF">
+     BSidesSF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesSF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3108/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2357/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1932/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1666/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1299/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/977/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesSF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/753/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/BSidesSF/2019">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/BSidesTLV">
+     BSidesTLV
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesTLV/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2008/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesTLV/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1680/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesTLV/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1403/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesTLV/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1078/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BTCTF">
+     BTCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BTCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2340/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2489,6 +2822,40 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/BxMCTF">
+     BxMCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BxMCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2004/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/ByteCTF">
+     Byte
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ByteCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1114/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="2">
     <a href="ctfs/ByteBandits">
      Byte Bandits
@@ -2518,18 +2885,66 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/ByteCTF">
-     Byte
+   <td rowspan="5">
+    <a href="ctfs/BYUCTF">
+     BYUCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/ByteCTF/2020">
-     2020
+    <a href="ctfs/BYUCTF/2026">
+     2026
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1114/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/3247/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BYUCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2715/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BYUCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2540/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BYUCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1935/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BYUCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1660/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2575,6 +2990,292 @@
     </a>
     <a href="https://github.com/sajjadium/ctf-writeups/tree/master/C3CTF/2017">
      PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/CakeCTF">
+     CakeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CakeCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1973/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CakeCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1683/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/castorsCTF">
+     castors
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/castorsCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1063/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CatTheQuest">
+     CatTheQuest
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CatTheQuest/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2414/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/CCCamp">
+     CCCamp
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CCCamp/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2048/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CCCamp/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/854/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Chaff">
+     Chaff
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Chaff/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1445/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Chujowy">
+     Chujowy
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Chujowy/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1087/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CircleCityCon">
+     CircleCityCon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CircleCityCon/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1350/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CodeBlue">
+     CODE BLUE
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CodeBlue/2018/Quals">
+     2018 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/636/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Codefest">
+     Codefest
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Codefest/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2648/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="7">
+    <a href="ctfs/Codegate">
+     Codegate
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Codegate/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3131/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2706/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2346/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2006/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2022/Quals">
+     2022 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1538/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2019/Quals">
+     2019 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/719/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Codegate/2018/Quals">
+     2018 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/542/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/Codegate/2018/Quals">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CodeVinci">
+     CodeVinci
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CodeVinci/2026">
+     2016
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3101/tasks/" target="_blank">
+     CTFtime
     </a>
    </td>
   </tr>
@@ -2685,6 +3386,76 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="4">
+    <a href="ctfs/corCTF">
+     corCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/corCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2763/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/corCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1928/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/corCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1656/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/corCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1364/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/cornCTF">
+     cornCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/cornCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2762/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="3">
     <a href="ctfs/CPCTF">
      CPCTF
@@ -2727,6 +3498,91 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/cr3">
+     cr3
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/cr3/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2288/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/cruXipher">
+     cruXipher
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/cruXipher/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/cruXipher/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2559/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Crackmes.oneReverseEngineering">
+     Crackmes.oneReverseEngineering
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Crackmes.oneReverseEngineering/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3014/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/CrateCTF">
+     CrateCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CrateCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2838/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CrateCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2489/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/CREST">
      CREST
     </a>
@@ -2738,6 +3594,47 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3477/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/CrewCTF">
+     CrewCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CrewCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2704/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CrewCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2223/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CrewCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2032/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2755,6 +3652,134 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2873/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Cryovault">
+     Cryovault
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Cryovault/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3441/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/Crypto">
+     Crypto
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Crypto/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2577/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Crypto/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2210/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Crypto/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1857/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Crypto/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1573/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Crypto/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1258/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CryptoNite">
+     CryptoNite
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CryptoNite/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3185/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Cryptoverse">
+     Cryptoverse
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Cryptoverse/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1907/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Cryptoverse/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1735/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2931,6 +3956,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/csictf">
+     csictf
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/csictf/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1081/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/CSS">
      CSS
     </a>
@@ -3046,490 +4088,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/CakeCTF">
-     CakeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CakeCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1973/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CakeCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1683/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CatTheQuest">
-     CatTheQuest
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CatTheQuest/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2414/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Chaff">
-     Chaff
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Chaff/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1445/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/CCCamp">
-     CCCamp
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CCCamp/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2048/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CCCamp/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/854/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Chujowy">
-     Chujowy
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Chujowy/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1087/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CircleCityCon">
-     CircleCityCon
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CircleCityCon/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1350/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CodeBlue">
-     CODE BLUE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CodeBlue/2018/Quals">
-     2018 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/636/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CodeVinci">
-     CodeVinci
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CodeVinci/2026">
-     2016
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3101/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Codefest">
-     Codefest
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Codefest/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2648/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="7">
-    <a href="ctfs/Codegate">
-     Codegate
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Codegate/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3131/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2706/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2346/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2006/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2022/Quals">
-     2022 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1538/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2019/Quals">
-     2019 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/719/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Codegate/2018/Quals">
-     2018 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/542/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/Codegate/2018/Quals">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Crackmes.oneReverseEngineering">
-     Crackmes.oneReverseEngineering
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Crackmes.oneReverseEngineering/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3014/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/CrateCTF">
-     CrateCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CrateCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2838/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CrateCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2489/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/CrewCTF">
-     CrewCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CrewCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2704/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CrewCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2223/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CrewCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2032/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Cryovault">
-     Cryovault
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Cryovault/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3441/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/Crypto">
-     Crypto
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Crypto/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2577/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Crypto/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2210/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Crypto/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1857/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Crypto/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1573/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Crypto/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1258/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CryptoNite">
-     CryptoNite
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CryptoNite/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3185/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/Cryptoverse">
-     Cryptoverse
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Cryptoverse/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1907/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Cryptoverse/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1735/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/Ctrl+Space">
      Ctrl+Space
@@ -3582,6 +4140,69 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/CyberApocalypse">
+     CyberApocalypse
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CyberApocalypse/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2674/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Cybercoliseum">
+     Cybercoliseum
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Cybercoliseum/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2341/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Cybercoliseum/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2100/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CyberGame">
+     CyberGame
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CyberGame/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3142/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/CYBERGON">
      CYBERGON
     </a>
@@ -3599,80 +4220,29 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/CyBRICS">
-     CyBRICS
+    <a href="ctfs/CyberGrabs">
+     CyberGrabs
     </a>
    </td>
    <td>
-    <a href="ctfs/CyBRICS/2021">
+    <a href="ctfs/CyberGrabs/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1556/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/CyberGrabs/2021">
      2021
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1306/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CyBRICS/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1012/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CyKor">
-     CyKor
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CyKor/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3028/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CybHackCTF">
-     CybHackCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CybHackCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2344/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CyberApocalypse">
-     CyberApocalypse
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CyberApocalypse/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2674/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1353/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -3816,30 +4386,47 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/Cybercoliseum">
-     Cybercoliseum
+   <td rowspan="1">
+    <a href="ctfs/CybHackCTF">
+     CybHackCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/Cybercoliseum/2024">
+    <a href="ctfs/CybHackCTF/2024">
      2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2341/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2344/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/CyBRICS">
+     CyBRICS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CyBRICS/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1306/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/Cybercoliseum/2023">
-     2023
+    <a href="ctfs/CyBRICS/2020">
+     2020
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2100/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1012/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -3857,6 +4444,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2468/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CyKor">
+     CyKor
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CyKor/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3028/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -3927,276 +4531,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1554/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/DCTF">
-     DCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1361/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/DEADFACE">
-     DEADFACE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DEADFACE/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3279/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEADFACE/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2912/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEADFACE/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2443/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEADFACE/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2031/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="8">
-    <a href="ctfs/DEFCON">
-     DEFCON
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DEFCON/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3205/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2604/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2229/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2022/Quals">
-     2022 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1661/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2021/Quals">
-     2021 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1254/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/994/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2019/Quals">
-     2019 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/762/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DEFCON/2018/Quals">
-     2018 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/608/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/DIVEROSINT">
-     DIVEROSINT
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DIVEROSINT/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2751/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DIVEROSINT/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2365/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/DUCKERZ">
-     DUCKERZ
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DUCKERZ/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3067/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/DaVinciCTF">
-     DaVinciCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/DaVinciCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2675/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DaVinciCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1858/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DaVinciCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1559/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/DaVinciCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1296/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -4323,6 +4657,76 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/darkCON">
+     darkCON
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/darkCON/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1250/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/DaVinciCTF">
+     DaVinciCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DaVinciCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2675/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DaVinciCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1858/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DaVinciCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1559/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DaVinciCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1296/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="7">
     <a href="ctfs/DawgCTF">
      DawgCTF
@@ -4412,6 +4816,23 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/DCTF">
+     DCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1361/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="2">
     <a href="ctfs/De1CTF">
      De1CTF
@@ -4436,6 +4857,59 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/843/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/DEADFACE">
+     DEADFACE
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DEADFACE/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3279/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEADFACE/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2912/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEADFACE/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2443/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEADFACE/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2031/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -4576,6 +5050,107 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="8">
+    <a href="ctfs/DEFCON">
+     DEFCON
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DEFCON/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3205/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2604/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2229/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2022/Quals">
+     2022 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1661/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2021/Quals">
+     2021 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1254/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/994/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2019/Quals">
+     2019 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/762/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DEFCON/2018/Quals">
+     2018 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/608/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/Defenit">
      Defenit
@@ -4694,6 +5269,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1459/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/DIVEROSINT">
+     DIVEROSINT
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DIVEROSINT/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2751/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/DIVEROSINT/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2365/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -4864,6 +5468,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/DUCKERZ">
+     DUCKERZ
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/DUCKERZ/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3067/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/E0F">
      E0F
     </a>
@@ -4909,6 +5530,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2959/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/eHaCON">
+     eHaCON
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/eHaCON/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1494/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -4961,23 +5599,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/ESCAPE">
-     ESCAPE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/ESCAPE/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2022/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/Engineer">
      Engineer
     </a>
@@ -5024,6 +5645,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/ESCAPE">
+     ESCAPE
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ESCAPE/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2022/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/EvlzCTF">
      Evlz
     </a>
@@ -5035,6 +5673,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1070/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/FacebookCTF">
+     Facebook
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/FacebookCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/781/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -5064,23 +5719,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1776/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/FacebookCTF">
-     Facebook
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/FacebookCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/781/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -5307,6 +5945,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/GaslightCTF">
+     GaslightCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/GaslightCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3181/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/GCC">
      GCC
     </a>
@@ -5335,81 +5990,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1745/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/GLSC">
-     Great Lakes Security Conference
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/GLSC/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1341/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/GPN">
-     GPN
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/GPN/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3041/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/GPN/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2694/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/GPN/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2257/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/GaslightCTF">
-     GaslightCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/GaslightCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3181/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -5581,6 +6161,64 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="3">
+    <a href="ctfs/GPN">
+     GPN
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/GPN/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3041/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/GPN/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2694/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/GPN/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2257/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/GLSC">
+     Great Lakes Security Conference
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/GLSC/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1341/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/GREP">
      GREP
@@ -5663,52 +6301,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/CyberGame">
-     CyberGame
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CyberGame/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3142/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/CyberGrabs">
-     CyberGrabs
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CyberGrabs/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1556/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/CyberGrabs/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1353/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="2">
     <a href="ctfs/H4ckc0n">
      H4ckc0n
@@ -5768,6 +6360,548 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/HackTheVote">
+     Hack The Vote
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackTheVote/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1017/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackZoneTunisia">
+     Hack Zone Tunisia
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackZoneTunisia/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1029/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="9">
+    <a href="ctfs/Hack.lu">
+     Hack.lu
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hack.lu/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3207/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2842/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2438/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1921/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1727/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1452/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1142/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/830/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hack.lu/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/699/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/Hack.lu/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Hackappatoi">
+     Hackappatoi
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hackappatoi/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2163/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Hackappatoi/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1815/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/HackASat">
+     HackASat
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackASat/2023/Quals">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1837/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackASat/2021/Quals">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1365/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackAstra">
+     HackAstra
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackAstra/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3270/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackCon">
+     HackCon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackCon/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/652/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/HackersPlayground">
+     Hacker's Playground
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackersPlayground/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2047/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackersPlayground/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1396/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackersPlayground/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1107/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackForAChange">
+     HackForAChange
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackForAChange/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3277/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackHavoc">
+     HackHavoc
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackHavoc/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2532/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Hackorn">
+     Hackorn
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hackorn/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2919/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Hackover">
+     Hackover
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hackover/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/689/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/HackPack">
+     HackPack
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackPack/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2333/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackPack/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1893/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackPack/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1620/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackPack/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1307/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HackPack/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1036/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/HacktivityCon">
+     HacktivityCon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HacktivityCon/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1444/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HacktivityCon/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1101/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackTM">
+     HackTM
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackTM/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/956/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HaixlaChapelle">
+     HaixlaChapelle
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HaixlaChapelle/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2951/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Hardware">
+     Hardware
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hardware/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3174/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Harekaze">
+     Harekaze
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Harekaze/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/789/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Harekaze/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/549/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Haruulzangi">
+     Haruulzangi
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Haruulzangi/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3379/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/HASBLCTF">
      HASBLCTF
     </a>
@@ -5785,6 +6919,40 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/HauntedPumpkin">
+     HauntedPumpkin
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HauntedPumpkin/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2918/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Hayyim">
+     Hayyim
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Hayyim/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1553/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/HCMUS">
      HCMUS
     </a>
@@ -5796,6 +6964,88 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1944/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/HeroCTF">
+     HeroCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HeroCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2869/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HeroCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2496/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HeroCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1951/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HeroCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1663/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/HeroCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1284/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HexionCTF">
+     Hexion
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HexionCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1014/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -5947,6 +7197,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/HiveCTF">
+     HiveCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HiveCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3233/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/HKCERT">
      HKCERT
     </a>
@@ -6045,681 +7312,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="9">
-    <a href="ctfs/Hack.lu">
-     Hack.lu
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hack.lu/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3207/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2842/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2438/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1921/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1727/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1452/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1142/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/830/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hack.lu/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/699/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/Hack.lu/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/HackASat">
-     HackASat
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackASat/2023/Quals">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1837/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackASat/2021/Quals">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1365/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackAstra">
-     HackAstra
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackAstra/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3270/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackCon">
-     HackCon
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackCon/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/652/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackForAChange">
-     HackForAChange
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackForAChange/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3277/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackHavoc">
-     HackHavoc
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackHavoc/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2532/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/HackPack">
-     HackPack
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackPack/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2333/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackPack/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1893/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackPack/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1620/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackPack/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1307/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackPack/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1036/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackTM">
-     HackTM
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackTM/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/956/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackTheVote">
-     Hack The Vote
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackTheVote/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1017/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackZoneTunisia">
-     Hack Zone Tunisia
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackZoneTunisia/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1029/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/Hackappatoi">
-     Hackappatoi
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hackappatoi/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2163/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Hackappatoi/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1815/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/HackersPlayground">
-     Hacker's Playground
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackersPlayground/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2047/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackersPlayground/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1396/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HackersPlayground/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1107/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Hackorn">
-     Hackorn
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hackorn/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2919/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Hackover">
-     Hackover
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hackover/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/689/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/HacktivityCon">
-     HacktivityCon
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HacktivityCon/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1444/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HacktivityCon/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1101/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HaixlaChapelle">
-     HaixlaChapelle
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HaixlaChapelle/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2951/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Hardware">
-     Hardware
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hardware/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3174/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/Harekaze">
-     Harekaze
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Harekaze/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/789/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Harekaze/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/549/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Haruulzangi">
-     Haruulzangi
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Haruulzangi/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3379/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HauntedPumpkin">
-     HauntedPumpkin
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HauntedPumpkin/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2918/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Hayyim">
-     Hayyim
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Hayyim/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1553/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/HeroCTF">
-     HeroCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HeroCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2869/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HeroCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2496/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HeroCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1951/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HeroCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1663/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/HeroCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1284/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HexionCTF">
-     Hexion
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HexionCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1014/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HiveCTF">
-     HiveCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HiveCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3233/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/HumanVsMachine">
      HumanVsMachine
@@ -6737,6 +7329,83 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="6">
+    <a href="ctfs/hxp">
+     hxp
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/hxp/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2924/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/hxp/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2437/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/hxp/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1845/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/hxp/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1447/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/hxp/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1134/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/hxp/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/647/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/ICHSA">
      ICHSA
@@ -6749,6 +7418,59 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1359/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/idekCTF">
+     idekCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/idekCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2746/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/idekCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2304/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/idekCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1839/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/idekCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1512/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -6812,6 +7534,59 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="4">
+    <a href="ctfs/ImaginaryCTF">
+     ImaginaryCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ImaginaryCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2396/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/ImaginaryCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2015/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/ImaginaryCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1670/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/ImaginaryCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1344/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/IMF">
      IMF
@@ -6829,6 +7604,183 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="3">
+    <a href="ctfs/INCOGNITO">
+     INCOGNITO
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/INCOGNITO/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3225/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/INCOGNITO/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2316/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/INCOGNITO/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1632/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/InCTF">
+     InCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/InCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1714/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/InCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1370/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/InCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/981/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/InCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/849/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/InCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/662/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/InCTF/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Infobahn">
+     Infobahn
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Infobahn/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2878/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/InfoSec">
+     InfoSec
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/InfoSec/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1823/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/IngonyamaZK">
+     IngonyamaZK
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/IngonyamaZK/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1996/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/InIt">
+     InIt
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/InIt/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3467/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/INShAck">
      INS'hAck
@@ -6841,6 +7793,168 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/763/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/insomnihack">
+     insomnihack
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/insomnihack/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2139/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/insomnihack/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1831/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/insomnihack/2022/Quals">
+     2022 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1505/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/insomnihack/2019/Quals">
+     2019 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/686/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Intent">
+     Intent
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Intent/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1454/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/InterlogicaCTFs">
+     InterlogicaCTFs
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/InterlogicaCTFs/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2301/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/InternetFestival">
+     InternetFestival
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/InternetFestival/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1855/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/involuntaryCTF">
+     involuntaryCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/involuntaryCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2813/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/IrisCTF">
+     IrisCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/IrisCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2503/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/IrisCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2085/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/IrisCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1774/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -6935,328 +8049,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/642/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/ImaginaryCTF">
-     ImaginaryCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/ImaginaryCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2396/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/ImaginaryCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2015/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/ImaginaryCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1670/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/ImaginaryCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1344/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/InCTF">
-     InCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/InCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1714/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/InCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1370/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/InCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/981/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/InCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/849/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/InCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/662/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/InCTF/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/INCOGNITO">
-     INCOGNITO
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/INCOGNITO/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3225/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/INCOGNITO/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2316/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/INCOGNITO/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1632/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/InIt">
-     InIt
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/InIt/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3467/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/InfoSec">
-     InfoSec
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/InfoSec/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1823/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Infobahn">
-     Infobahn
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Infobahn/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2878/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/IngonyamaZK">
-     IngonyamaZK
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/IngonyamaZK/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1996/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Intent">
-     Intent
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Intent/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1454/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/InterlogicaCTFs">
-     InterlogicaCTFs
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/InterlogicaCTFs/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2301/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/InternetFestival">
-     InternetFestival
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/InternetFestival/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1855/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/IrisCTF">
-     IrisCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/IrisCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2503/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/IrisCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2085/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/IrisCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1774/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -7402,6 +8194,83 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="6">
+    <a href="ctfs/justCTF">
+     justCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/justCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2711/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/justCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2342/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/justCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1930/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/justCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1631/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/justCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1050/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/justCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/943/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/K">
      K
@@ -7460,23 +8329,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1438/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/KBxAc">
-     KBxAc
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/KBxAc/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3456/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -7581,6 +8433,40 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/KBxAc">
+     KBxAc
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/KBxAc/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3456/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/KillerQueen">
+     KillerQueen
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/KillerQueen/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1482/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="2">
     <a href="ctfs/Kind4SUS">
      Kind4SUS
@@ -7605,52 +8491,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2703/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/KITCTFCTF">
-     KITCTFCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/KITCTFCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1965/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/KITCTFCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1810/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/KillerQueen">
-     KillerQueen
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/KillerQueen/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1482/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -7686,128 +8526,29 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/KubSTU">
-     KubSTU
+    <a href="ctfs/KITCTFCTF">
+     KITCTFCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/KubSTU/2026">
-     2026
+    <a href="ctfs/KITCTFCTF/2023">
+     2023
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/3446/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1965/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/KubSTU/2026">
-     2026
+    <a href="ctfs/KITCTFCTF/2022">
+     2022
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/3177/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/KubanCTF">
-     KubanCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/KubanCTF/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2092/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/L3HCTF">
-     L3HCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/L3HCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2823/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/L3HCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2236/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/L3HCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1510/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/L3akCTF">
-     L3akCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/L3akCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3061/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/L3akCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2629/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/L3akCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2322/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1810/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -7861,6 +8602,134 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1545/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/KubanCTF">
+     KubanCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/KubanCTF/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2092/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/KubSTU">
+     KubSTU
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/KubSTU/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3446/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/KubSTU/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3177/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/L3akCTF">
+     L3akCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/L3akCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3061/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/L3akCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2629/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/L3akCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2322/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/L3HCTF">
+     L3HCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/L3HCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2823/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/L3HCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2236/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/L3HCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1510/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -7931,71 +8800,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1732/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/LINE">
-     LINE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/LINE/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2819/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LINE/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2119/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LINE/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1716/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LINE/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1472/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/LINE/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1269/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -8083,6 +8887,64 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/Layer7">
+     Layer7
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Layer7/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1179/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Layer7/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/895/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/LedgerDonjon">
+     Ledger Donjon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/LedgerDonjon/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1516/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LedgerDonjon/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1173/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="6">
     <a href="ctfs/LexingtonInformaticsTournament">
      LexingtonInformaticsTournament
@@ -8161,52 +9023,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/LYKNCTF">
-     LYKNCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/LYKNCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3280/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/Layer7">
-     Layer7
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Layer7/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1179/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Layer7/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/895/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/LilacCTF">
      LilacCTF
     </a>
@@ -8223,30 +9039,271 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/LedgerDonjon">
-     Ledger Donjon
+   <td rowspan="5">
+    <a href="ctfs/LINE">
+     LINE
     </a>
    </td>
    <td>
-    <a href="ctfs/LedgerDonjon/2021">
-     2021
+    <a href="ctfs/LINE/2025">
+     2025
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1516/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2819/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/LedgerDonjon/2020">
-     2020
+    <a href="ctfs/LINE/2024">
+     2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1173/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2119/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LINE/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1716/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LINE/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1472/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/LINE/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1269/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/LYKNCTF">
+     LYKNCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/LYKNCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3280/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="10">
+    <a href="ctfs/m0leCon">
+     m0leCon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/m0leCon/2026/Beginner">
+     2026 Beginner
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3017/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2946/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2025/Beginner">
+     2025 Beginner
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2578/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2440/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1898/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2022/Beginner">
+     2022 Beginner
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1813/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2022/Quals">
+     2022 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1615/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2021/Quals">
+     2021 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1325/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2020/Finals">
+     2020 Finals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1135/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/m0leCon/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1025/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/MaltaCTF">
+     MaltaCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/MaltaCTF/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2776/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/MapleCTF">
+     MapleCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/MapleCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2038/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/MapleCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1676/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Mapna">
+     Mapna
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Mapna/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2205/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -8342,40 +9399,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/MIPT">
-     MIPT
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/MIPT/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3162/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/MUST">
-     MUST
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/MUST/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2175/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/MeePwn">
      MeePwn
     </a>
@@ -8391,69 +9414,6 @@
     </a>
     <a href="https://github.com/sajjadium/ctf-writeups/tree/master/MeePwn/2018/Quals">
      PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/MaltaCTF">
-     MaltaCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/MaltaCTF/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2776/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/MapleCTF">
-     MapleCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/MapleCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2038/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/MapleCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1676/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Mapna">
-     Mapna
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Mapna/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2205/tasks/" target="_blank">
-     CTFtime
     </a>
    </td>
   </tr>
@@ -8664,6 +9624,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/MIPT">
+     MIPT
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/MIPT/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3162/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/MntcrlCTF">
      MntcrlCTF
     </a>
@@ -8675,6 +9652,52 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3282/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/MUST">
+     MUST
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/MUST/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2175/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/n00bzCTF">
+     n00bzCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/n00bzCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2378/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/n00bzCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1895/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -8844,183 +9867,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/NCTF">
-     NCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3206/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/NDIASAutomotiveIoT">
-     NDIASAutomotiveIoT
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NDIASAutomotiveIoT/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3276/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/NNS">
-     NNS
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NNS/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3097/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/NNS/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2684/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/NewYear">
-     NewYear
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NewYear/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3021/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/NewYear/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2218/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/NewportBlakeCTF">
-     NewportBlakeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NewportBlakeCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2072/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/NexHunt">
-     NexHunt
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NexHunt/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3037/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Nexus">
-     Nexus
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Nexus/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2331/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/NOESCAPE">
-     NOESCAPE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NOESCAPE/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1822/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/NTUA_H4CK">
-     NOESCAPE
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/NTUA_H4CK/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2571/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="7">
     <a href="ctfs/NahamCon">
      NahamCon
@@ -9105,6 +9951,248 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1067/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NCTF">
+     NCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3206/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NDIASAutomotiveIoT">
+     NDIASAutomotiveIoT
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NDIASAutomotiveIoT/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3276/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NewportBlakeCTF">
+     NewportBlakeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NewportBlakeCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2072/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/NewYear">
+     NewYear
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NewYear/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3021/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/NewYear/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2218/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NexHunt">
+     NexHunt
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NexHunt/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3037/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Nexus">
+     Nexus
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Nexus/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2331/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/niteCTF">
+     niteCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/niteCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2851/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/niteCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2461/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/niteCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2207/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/niteCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1758/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/niteCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1449/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/NNS">
+     NNS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NNS/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3097/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/NNS/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2684/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NOESCAPE">
+     NOESCAPE
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NOESCAPE/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1822/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/NTUA_H4CK">
+     NOESCAPE
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/NTUA_H4CK/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2571/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -9236,6 +10324,98 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="7">
+    <a href="ctfs/nullconHackIM">
+     nullconHackIM
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/nullconHackIM/2026-Goa">
+     2026 Goa
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3066/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2025-Berlin">
+     2025 Berlin
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2874/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2023-Goa">
+     2023 Goa
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2065/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2023-Berlin">
+     2023 Berlin
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1900/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1718/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/741/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/nullconHackIM/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/566/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/NullconHackIM/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/OFPPT">
      OFPPT
@@ -9270,6 +10450,59 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="4">
+    <a href="ctfs/openECSC">
+     openECSC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/openECSC/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2940/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/openECSC/2024-round3">
+     2024-round3
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2355/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/openECSC/2024-round2">
+     2024-round2
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2354/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/openECSC/2024-round1">
+     2024-round1
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2305/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/OSCTF">
      OSCTF
@@ -9282,6 +10515,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2416/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/osuigaming">
+     osu!gaming
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/osuigaming/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2801/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/osuigaming/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/998/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -9334,40 +10596,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/P3rf3ctr00t">
-     P3rf3ctr00t
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/P3rf3ctr00t/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3009/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/PBjar">
-     PBjar
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/PBjar/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1430/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/P.W.N">
      P.W.N
     </a>
@@ -9385,17 +10613,46 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/PINK+">
-     PINK+
+    <a href="ctfs/P3rf3ctr00t">
+     P3rf3ctr00t
     </a>
    </td>
    <td>
-    <a href="ctfs/PINK+/2026">
-     2026
+    <a href="ctfs/P3rf3ctr00t/2025">
+     2025
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/3331/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/3009/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/p4ctf">
+     p4ctf
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/p4ctf/2023/Quals">
+     2023 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1976/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/p4ctf/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1793/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -9501,6 +10758,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/PBjar">
+     PBjar
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/PBjar/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1430/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/Pearl">
      Pearl
     </a>
@@ -9512,6 +10786,146 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2231/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/perfectblue">
+     perfectblue
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/perfectblue/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1763/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/perfectblue/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1371/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/perfectblue/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1121/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/picoCTF">
+     picoCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/picoCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1150/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/picoCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/914/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/pingCTF">
+     pingCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/pingCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3147/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/pingCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2670/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/pingCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1987/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/pingCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1769/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/PINK+">
+     PINK+
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/PINK+/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3331/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -9669,6 +11083,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2082/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/plfanzenCFT">
+     plfanzenCFT
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/plfanzenCFT/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3090/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -9959,6 +11390,23 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/QnQSec">
+     QnQSec
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/QnQSec/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2826/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="2">
     <a href="ctfs/QUESTCON">
      QUESTCON
@@ -9983,23 +11431,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2141/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/QnQSec">
-     QnQSec
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/QnQSec/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2826/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -10092,6 +11523,40 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/RaRCTF">
+     RaRCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/RaRCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1342/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/RaziCTF">
+     Razi
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/RaziCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1167/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="6">
     <a href="ctfs/RCTF">
      RCTF
@@ -10168,6 +11633,180 @@
     </a>
     <a href="https://github.com/sajjadium/ctf-writeups/tree/master/RCTF/2018">
      PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/RealWorld">
+     Real World
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/RealWorld/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2172/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/RealWorld/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1797/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/RealWorld/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1507/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/RealWorld/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1198/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/RealWorld/2019/Quals">
+     2019 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/841/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/redpwn">
+     redpwn
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/redpwn/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1706/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/redpwn/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1327/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/redpwn">
+     redpwn
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/redpwn/2020">
+     2020
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/RedShift.Eclipse2">
+     RedShift.Eclipse2
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/RedShift.Eclipse2/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2541/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Remedy">
+     Remedy
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Remedy/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2618/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/rgbCTF">
+     rgbCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/rgbCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1042/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Ricerca">
+     Ricerca
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Ricerca/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1920/tasks/" target="_blank">
+     CTFtime
     </a>
    </td>
   </tr>
@@ -10274,6 +11913,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/Rooters">
+     Rooters
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Rooters/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/886/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/RSTCON">
      RSTCON
     </a>
@@ -10308,190 +11964,6 @@
   </tr>
   <tr>
    <td rowspan="1">
-    <a href="ctfs/RVCExIITBxYCF">
-     RVCExIITBxYCF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/RVCExIITBxYCF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2385/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/RaRCTF">
-     RaRCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/RaRCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1342/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/RaziCTF">
-     Razi
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/RaziCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1167/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/RealWorld">
-     Real World
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/RealWorld/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2172/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/RealWorld/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1797/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/RealWorld/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1507/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/RealWorld/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1198/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/RealWorld/2019/Quals">
-     2019 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/841/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/RedShift.Eclipse2">
-     RedShift.Eclipse2
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/RedShift.Eclipse2/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2541/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Remedy">
-     Remedy
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Remedy/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2618/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Ricerca">
-     Ricerca
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Ricerca/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1920/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Rooters">
-     Rooters
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Rooters/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/886/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
     <a href="ctfs/Rush">
      Rush
     </a>
@@ -10509,6 +11981,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/RVCExIITBxYCF">
+     RVCExIITBxYCF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/RVCExIITBxYCF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2385/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/S4CTF">
      S4CTF
     </a>
@@ -10520,6 +12009,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1329/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/SanDiego">
+     SanDiego
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SanDiego/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2325/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SanDiego/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1910/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -10566,47 +12084,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="3">
-    <a href="ctfs/SCTF">
-     SCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2483/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1539/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1068/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/Scarlet">
      Scarlet
@@ -10648,6 +12125,47 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2792/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/SCTF">
+     SCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2483/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1539/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1068/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -10773,151 +12291,6 @@
     </a>
     <a href="https://github.com/sajjadium/ctf-writeups/tree/master/SECCON/2017/Quals">
      PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/SHELL">
-     SHELL
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SHELL/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1604/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SHELL/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1362/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/SEETF">
-     SEETF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SEETF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1828/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SEETF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1543/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/SPbCTF">
-     SPbCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SPbCTF/2021/Quals">
-     2021 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1378/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SPbCTF/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1188/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/SUSCTF">
-     SUSCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SUSCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2620/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SUSCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1566/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/SanDiego">
-     SanDiego
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SanDiego/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2325/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SanDiego/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1910/tasks/" target="_blank">
-     CTFtime
     </a>
    </td>
   </tr>
@@ -11069,6 +12442,35 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/SEETF">
+     SEETF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SEETF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1828/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SEETF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1543/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="5">
     <a href="ctfs/SekaiCTF">
      SekaiCTF
@@ -11134,30 +12536,18 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/SpringForwardCTF">
-     SpringForwardCTF
+   <td rowspan="1">
+    <a href="ctfs/Shaastra">
+     Shaastra
     </a>
    </td>
    <td>
-    <a href="ctfs/SpringForwardCTF/2024">
+    <a href="ctfs/Shaastra/2024">
      2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2348/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/SpringForwardCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1927/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2220/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11221,18 +12611,30 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/Shaastra">
-     Shaastra
+   <td rowspan="2">
+    <a href="ctfs/SHELL">
+     SHELL
     </a>
    </td>
    <td>
-    <a href="ctfs/Shaastra/2024">
-     2024
+    <a href="ctfs/SHELL/2022">
+     2022
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2220/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1604/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SHELL/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1362/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11267,6 +12669,69 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2637/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/sknbCTF">
+     sknbCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/sknbCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2947/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/smileyCTF">
+     smileyCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/smileyCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2591/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/snakeCTF">
+     snakeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/snakeCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2418/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/snakeCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2158/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11348,6 +12813,35 @@
   </tr>
   <tr>
    <td rowspan="2">
+    <a href="ctfs/SPbCTF">
+     SPbCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SPbCTF/2021/Quals">
+     2021 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1378/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SPbCTF/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1188/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
     <a href="ctfs/SpookyCTF">
      SpookyCTF
     </a>
@@ -11376,66 +12870,71 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="5">
-    <a href="ctfs/Block">
-     Block
+   <td rowspan="2">
+    <a href="ctfs/SpringForwardCTF">
+     SpringForwardCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/Block/2024">
+    <a href="ctfs/SpringForwardCTF/2024">
      2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2517/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2348/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/Block/2023">
+    <a href="ctfs/SpringForwardCTF/2023">
      2023
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2111/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1927/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/squ1rrel">
+     squ1rrel
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/squ1rrel/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3234/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/Block/2022">
-     2022
+    <a href="ctfs/squ1rrel/2025">
+     2025
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1756/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2708/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/Block/2021">
-     2021
+    <a href="ctfs/squ1rrel/2024">
+     2024
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1496/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Block/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1174/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2370/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11511,74 +13010,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="5">
-    <a href="ctfs/StarCTF">
-     *CTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/StarCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2045/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/StarCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1609/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/StarCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1242/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/StarCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/778/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/StarCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/614/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/StarCTF/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/Starpwn">
      Starpwn
@@ -11591,23 +13022,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3342/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/SuSeC">
-     SuSeC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SuSeC/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1007/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11744,6 +13158,52 @@
   </tr>
   <tr>
    <td rowspan="2">
+    <a href="ctfs/SUSCTF">
+     SUSCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SUSCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2620/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/SUSCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1566/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/SuSeC">
+     SuSeC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SuSeC/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1007/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
     <a href="ctfs/SwampCTF">
      SwampCTF
     </a>
@@ -11801,6 +13261,57 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1575/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/TaipanByte">
+     TaipanByte
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TaipanByte/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3086/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/TallDwarfHostingHostingTakeover">
+     TallDwarfHostingHostingTakeover
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TallDwarfHostingHostingTakeover/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3394/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Tamil">
+     Tamil
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Tamil/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1440/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -11926,590 +13437,6 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/TCP1P">
-     TCP1P
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TCP1P/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2256/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TCP1P/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2001/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/TFC">
-     TFC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TFC/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2822/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TFC/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2423/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TFC/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2034/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TFC/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1647/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TFC/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1501/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/TGHACK">
-     TG:HACK
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TGHACK/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/932/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/THCon">
-     THCon
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/THCon/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2660/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/THCon/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2269/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/THCon/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1628/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/THCon/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1381/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/THEMCTF">
-     THEMCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/THEMCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3209/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/THJCC">
-     THJCC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/THJCC/2026-Summer">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3343/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/THJCC/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3088/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/THJCC/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2361/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="6">
-    <a href="ctfs/TJCTF">
-     TJCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TJCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3195/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TJCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2809/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TJCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2321/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TJCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1865/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TJCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1599/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TJCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/928/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/TPCTF">
-     TPCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TPCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2645/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TPCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2161/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/TMUCTF">
-     TMUCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TMUCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1427/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/TRX">
-     TRX
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TRX/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3141/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TRX/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2654/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/TSCCTF">
-     TSCCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TSCCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2598/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="6">
-    <a href="ctfs/TSG">
-     TSG
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TSG/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2867/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TSG/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2424/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TSG/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2013/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TSG/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1431/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TSG/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1004/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TSG/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/758/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/TUCTF">
-     TUCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TUCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3518/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TUCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2584/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TUCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2173/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TUCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1830/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/TUCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/650/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/TallDwarfHostingHostingTakeover">
-     TallDwarfHostingHostingTakeover
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TallDwarfHostingHostingTakeover/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3394/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Tamil">
-     Tamil
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Tamil/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1440/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/TaipanByte">
-     TaipanByte
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/TaipanByte/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3086/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
     <a href="ctfs/Tasteless">
      Tasteless
     </a>
@@ -12533,6 +13460,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1124/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/TCP1P">
+     TCP1P
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TCP1P/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2256/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TCP1P/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2001/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -12702,6 +13658,141 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="5">
+    <a href="ctfs/TFC">
+     TFC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TFC/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2822/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TFC/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2423/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TFC/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2034/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TFC/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1647/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TFC/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1501/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/TGHACK">
+     TG:HACK
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TGHACK/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/932/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/THCon">
+     THCon
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/THCon/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2660/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/THCon/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2269/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/THCon/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1628/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/THCon/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1381/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/TheCyberJawaraInternational">
      TheCyberJawaraInternational
@@ -12737,6 +13828,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/THEMCTF">
+     THEMCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/THEMCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3209/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/TheOdyssey">
      TheOdyssey
     </a>
@@ -12748,6 +13856,158 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2029/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/THJCC">
+     THJCC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/THJCC/2026-Summer">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3343/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/THJCC/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3088/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/THJCC/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2361/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="6">
+    <a href="ctfs/TJCTF">
+     TJCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TJCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3195/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TJCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2809/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TJCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2321/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TJCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1865/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TJCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1599/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TJCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/928/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/tkbctf">
+     tkbctf
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/tkbctf/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3091/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/TMUCTF">
+     TMUCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TMUCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1427/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -12806,6 +14066,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/651/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/TPCTF">
+     TPCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TPCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2645/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TPCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2161/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -12880,6 +14169,129 @@
   </tr>
   <tr>
    <td rowspan="2">
+    <a href="ctfs/TRX">
+     TRX
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TRX/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3141/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TRX/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2654/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/TSCCTF">
+     TSCCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TSCCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2598/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="6">
+    <a href="ctfs/TSG">
+     TSG
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TSG/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2867/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TSG/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2424/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TSG/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2013/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TSG/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1431/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TSG/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1004/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TSG/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/758/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
     <a href="ctfs/TsukuCTF">
      TsukuCTF
     </a>
@@ -12903,6 +14315,71 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1442/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5">
+    <a href="ctfs/TUCTF">
+     TUCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/TUCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3518/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TUCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2584/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TUCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2173/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TUCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1830/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/TUCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/650/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -12978,6 +14455,84 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1674/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/iCTF">
+     UCSB iCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/iCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/567/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/iCTF/2018">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/UCTF">
+     UCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2460/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2067/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Ugra">
+     Ugra
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Ugra/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2693/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Ugra/2024/Quals">
+     2024 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1246/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -13087,6 +14642,76 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/Ulisse">
+     Ulisse
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Ulisse/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2735/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/UMassCTF">
+     UMassCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UMassCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2937/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UMassCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2287/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UMassCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1561/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UMassCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1282/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="6">
     <a href="ctfs/UMDCTF">
      UMDCTF
@@ -13164,93 +14789,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="4">
-    <a href="ctfs/UMassCTF">
-     UMassCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UMassCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2937/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UMassCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2287/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UMassCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1561/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UMassCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1282/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/UNI6ctf">
-     UNI6ctf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UNI6ctf/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3226/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/UNSDG">
-     UNSDG
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UNSDG/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3184/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="3">
     <a href="ctfs/UNbreakableInternational">
      UNbreakableInternational
@@ -13287,6 +14825,212 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2297/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/Undutmaning">
+     Undutmaning
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Undutmaning/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2987/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Undutmaning/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2283/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/UNI6ctf">
+     UNI6ctf
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UNI6ctf/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3226/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Union">
+     Union
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Union/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1246/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Universal">
+     Universal
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Universal/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3237/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/UniVsThreats">
+     UniVsThreats
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UniVsThreats/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3092/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/UNSDG">
+     UNSDG
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UNSDG/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3184/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/UofTCTF">
+     UofTCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UofTCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2969/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UofTCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2570/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/UofTCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2219/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/upCTF">
+     upCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/upCTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3073/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/UrchinSecAware">
+     UrchinSecAware
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UrchinSecAware/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2527/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/UrchinSecTanzaniaNational">
+     UrchinSecTanzaniaNational
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/UrchinSecTanzaniaNational/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2327/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -13431,236 +15175,6 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/Ugra">
-     Ugra
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Ugra/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2693/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Ugra/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1246/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Ulisse">
-     Ulisse
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Ulisse/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2735/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/Undutmaning">
-     Undutmaning
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Undutmaning/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2987/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Undutmaning/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2283/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Union">
-     Union
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Union/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1246/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/UniVsThreats">
-     UniVsThreats
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UniVsThreats/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3092/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Universal">
-     Universal
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Universal/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3237/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/UofTCTF">
-     UofTCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UofTCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2969/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UofTCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2570/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UofTCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2219/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/UrchinSecAware">
-     UrchinSecAware
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UrchinSecAware/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2527/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/UrchinSecTanzaniaNational">
-     UrchinSecTanzaniaNational
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UrchinSecTanzaniaNational/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2327/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/UCTF">
-     UCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/UCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2460/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/UCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2067/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
     <a href="ctfs/V1T">
      V1T
     </a>
@@ -13689,35 +15203,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/VULNCON">
-     VULNCON
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/VULNCON/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1469/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/VULNCON/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1149/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/ViettelMates">
      Viettel Mates
@@ -13736,6 +15221,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/vikeCTF">
+     vikeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/vikeCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2263/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/VirSecCon">
      VirSecCon
     </a>
@@ -13747,6 +15249,59 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1032/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="4">
+    <a href="ctfs/VishwaCTF">
+     VishwaCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/VishwaCTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2630/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/VishwaCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1904/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/VishwaCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1548/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/VishwaCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1286/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -13841,6 +15396,76 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="3">
+    <a href="ctfs/vsCTF">
+     vsCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/vsCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2248/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/vsCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2053/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/vsCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1658/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/VULNCON">
+     VULNCON
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/VULNCON/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1469/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/VULNCON/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1149/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/VulnX">
      VulnX
@@ -13904,6 +15529,81 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/WaniCTF">
+     WaniCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WaniCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2377/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WaniCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1988/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/WannaGameChampionship">
+     WannaGameChampionship
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WannaGameChampionship/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2898/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WannaGameChampionship/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2146/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Wargames.MY">
+     Wargames.MY
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Wargames.MY/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2597/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/WATCTF">
      WATCTF
@@ -13916,6 +15616,171 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2727/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/watevrCTF">
+     watevr
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/watevrCTF/2019">
+     2019
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/893/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/WebArena">
+     WebArena
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WebArena/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2939/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/WeCTF">
+     WeCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WeCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1546/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WeCTF/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1231/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/WhiteHat">
+     WhiteHat Grand Prix
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WhiteHat/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/942/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WhiteHat/2018/Quals">
+     2018 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/656/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/WhiteHat/2018/Quals">
+     PersianCats
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/WHY">
+     WHY
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WHY/2025/Finals">
+     2025 Finals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2680/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WHY/2025/Quals">
+     2025 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2679/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3">
+    <a href="ctfs/Winja">
+     Winja
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Winja/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2692/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Winja/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2094/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/Winja/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1603/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -13962,30 +15827,95 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/WHY">
-     WHY
+   <td rowspan="5">
+    <a href="ctfs/WolvCTF">
+     WolvCTF
     </a>
    </td>
    <td>
-    <a href="ctfs/WHY/2025/Finals">
-     2025 Finals
+    <a href="ctfs/WolvCTF/2026">
+     2026
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2680/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/3049/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/WHY/2025/Quals">
-     2025 Quals
+    <a href="ctfs/WolvCTF/2025">
+     2025
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/2679/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/2579/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WolvCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2240/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WolvCTF/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1866/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WolvCTF/2022">
+     2022
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1612/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/WorldWide">
+     WorldWide
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/WorldWide/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2753/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/WorldWide/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2572/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -14106,288 +16036,29 @@
   </tr>
   <tr>
    <td rowspan="2">
-    <a href="ctfs/WaniCTF">
-     WaniCTF
+    <a href="ctfs/wtf">
+     wtf
     </a>
    </td>
    <td>
-    <a href="ctfs/WaniCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2377/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WaniCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1988/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/WannaGameChampionship">
-     WannaGameChampionship
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WannaGameChampionship/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2898/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WannaGameChampionship/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2146/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Wargames.MY">
-     Wargames.MY
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Wargames.MY/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2597/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/WeCTF">
-     WeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WeCTF/2022">
+    <a href="ctfs/wtf/2022">
      2022
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1546/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1589/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
   </tr>
   <tr>
    <td>
-    <a href="ctfs/WeCTF/2021">
+    <a href="ctfs/wtf/2021">
      2021
     </a>
    </td>
    <td>
-    <a href="https://ctftime.org/event/1231/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/WebArena">
-     WebArena
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WebArena/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2939/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/Winja">
-     Winja
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Winja/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2692/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Winja/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2094/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/Winja/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1603/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/WhiteHat">
-     WhiteHat Grand Prix
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WhiteHat/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/942/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WhiteHat/2018/Quals">
-     2018 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/656/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/WhiteHat/2018/Quals">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/WolvCTF">
-     WolvCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WolvCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3049/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WolvCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2579/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WolvCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2240/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WolvCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1866/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WolvCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1612/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/WorldWide">
-     WorldWide
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/WorldWide/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2753/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/WorldWide/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2572/tasks/" target="_blank">
+    <a href="https://ctftime.org/event/1373/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -14417,69 +16088,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1911/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BxMCTF">
-     BxMCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BxMCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2004/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/x3CTF">
-     x3CTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/x3CTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3450/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/x3CTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2467/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/XCTF-DubheCTF">
-     XCTF-DubheCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/XCTF-DubheCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2279/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -14538,6 +16146,52 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="2">
+    <a href="ctfs/x3CTF">
+     x3CTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/x3CTF/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3450/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/x3CTF/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2467/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/XCTF-DubheCTF">
+     XCTF-DubheCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/XCTF-DubheCTF/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2279/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/Z0d1ak">
      Z0d1ak
@@ -14550,1677 +16204,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/3370/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/Zh3r0">
-     Zh3r0
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/Zh3r0/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1285/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="7">
-    <a href="ctfs/angstromCTF">
-     angstromCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/angstromCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2375/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1859/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1588/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1265/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/982/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/774/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/angstromCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/577/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="7">
-    <a href="ctfs/b01lers">
-     b01lers
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/b01lers/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3153/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2652/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2250/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1875/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1583/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1259/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/b01lers/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/974/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/bi0sCTF">
-     bi0sCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/bi0sCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3480/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/bi0sCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2672/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/bi0sCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2117/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/boot2root">
-     b00t2root
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/boot2root/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1202/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/castorsCTF">
-     castors
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/castorsCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1063/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/cornCTF">
-     cornCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/cornCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2762/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/corCTF">
-     corCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/corCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2763/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/corCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1928/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/corCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1656/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/corCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1364/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/cr3">
-     cr3
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/cr3/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2288/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/cruXipher">
-     cruXipher
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/cruXipher/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/cruXipher/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2559/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/csictf">
-     csictf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/csictf/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1081/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/darkCON">
-     darkCON
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/darkCON/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1250/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/eHaCON">
-     eHaCON
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/eHaCON/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1494/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="6">
-    <a href="ctfs/hxp">
-     hxp
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/hxp/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2924/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/hxp/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2437/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/hxp/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1845/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/hxp/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1447/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/hxp/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1134/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/hxp/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/647/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/iCTF">
-     UCSB iCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/iCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/567/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/iCTF/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/idekCTF">
-     idekCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/idekCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2746/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/idekCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2304/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/idekCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1839/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/idekCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1512/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/insomnihack">
-     insomnihack
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/insomnihack/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2139/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/insomnihack/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1831/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/insomnihack/2022/Quals">
-     2022 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1505/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/insomnihack/2019/Quals">
-     2019 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/686/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/involuntaryCTF">
-     involuntaryCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/involuntaryCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2813/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="6">
-    <a href="ctfs/justCTF">
-     justCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/justCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2711/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/justCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2342/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/justCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1930/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/justCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1631/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/justCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1050/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/justCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/943/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/kksctf">
-     #kksctf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/kksctf/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1112/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/kksctf/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/874/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="10">
-    <a href="ctfs/m0leCon">
-     m0leCon
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/m0leCon/2026/Beginner">
-     2026 Beginner
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3017/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2025/Quals">
-     2025 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2946/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2025/Beginner">
-     2025 Beginner
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2578/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2024/Quals">
-     2024 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2440/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1898/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2022/Beginner">
-     2022 Beginner
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1813/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2022/Quals">
-     2022 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1615/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2021/Quals">
-     2021 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1325/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2020/Finals">
-     2020 Finals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1135/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/m0leCon/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1025/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/n00bzCTF">
-     n00bzCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/n00bzCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2378/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/n00bzCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1895/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="5">
-    <a href="ctfs/niteCTF">
-     niteCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/niteCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2851/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/niteCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2461/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/niteCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2207/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/niteCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1758/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/niteCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1449/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="7">
-    <a href="ctfs/nullconHackIM">
-     nullconHackIM
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/nullconHackIM/2026-Goa">
-     2026 Goa
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3066/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2025-Berlin">
-     2025 Berlin
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2874/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2023-Goa">
-     2023 Goa
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2065/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2023-Berlin">
-     2023 Berlin
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1900/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1718/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/741/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/nullconHackIM/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/566/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/NullconHackIM/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/openECSC">
-     openECSC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/openECSC/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2940/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/openECSC/2024-round3">
-     2024-round3
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2355/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/openECSC/2024-round2">
-     2024-round2
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2354/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/openECSC/2024-round1">
-     2024-round1
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2305/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/osuigaming">
-     osu!gaming
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/osuigaming/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2801/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/osuigaming/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/998/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/p4ctf">
-     p4ctf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/p4ctf/2023/Quals">
-     2023 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1976/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/p4ctf/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1793/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/perfectblue">
-     perfectblue
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/perfectblue/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1763/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/perfectblue/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1371/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/perfectblue/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1121/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/picoCTF">
-     picoCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/picoCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1150/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/picoCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/914/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/pingCTF">
-     pingCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/pingCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3147/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/pingCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2670/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/pingCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1987/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/pingCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1769/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/plfanzenCFT">
-     plfanzenCFT
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/plfanzenCFT/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3090/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/redpwn">
-     redpwn
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/redpwn/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1706/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/redpwn/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1327/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/redpwn">
-     redpwn
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/redpwn/2020">
-     2020
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/rgbCTF">
-     rgbCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/rgbCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1042/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/sknbCTF">
-     sknbCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/sknbCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2947/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/smileyCTF">
-     smileyCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/smileyCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2591/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/snakeCTF">
-     snakeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/snakeCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2418/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/snakeCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2158/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/squ1rrel">
-     squ1rrel
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/squ1rrel/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3234/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/squ1rrel/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2708/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/squ1rrel/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2370/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/tkbctf">
-     tkbctf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/tkbctf/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3091/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/upCTF">
-     upCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/upCTF/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3073/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/vikeCTF">
-     vikeCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/vikeCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2263/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="4">
-    <a href="ctfs/VishwaCTF">
-     VishwaCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/VishwaCTF/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2630/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/VishwaCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1904/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/VishwaCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1548/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/VishwaCTF/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1286/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/vsCTF">
-     vsCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/vsCTF/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2248/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/vsCTF/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2053/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/vsCTF/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1658/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/watevrCTF">
-     watevr
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/watevrCTF/2019">
-     2019
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/893/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="2">
-    <a href="ctfs/wtf">
-     wtf
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/wtf/2022">
-     2022
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1589/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/wtf/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1373/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -16274,6 +16257,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1006/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/Zh3r0">
+     Zh3r0
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/Zh3r0/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1285/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
