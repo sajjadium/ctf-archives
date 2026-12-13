@@ -14,6 +14,23 @@
  </thead>
  <tbody>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/SecurITyChallengeVianuCTF">
+     SecurITyChallengeVianuCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SecurITyChallengeVianuCTF/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3524/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="2">
     <a href="ctfs/kksctf">
      #kksctf
