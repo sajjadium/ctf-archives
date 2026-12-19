@@ -14,23 +14,6 @@
  </thead>
  <tbody>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/SecurITyChallengeVianuCTF">
-     SecurITyChallengeVianuCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/SecurITyChallengeVianuCTF/2026/Quals">
-     2026 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3524/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="2">
     <a href="ctfs/kksctf">
      #kksctf
@@ -3531,35 +3514,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="2">
-    <a href="ctfs/cruXipher">
-     cruXipher
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/cruXipher/2026">
-     2026
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/3369/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/cruXipher/2024">
-     2024
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2559/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="1">
     <a href="ctfs/Crackmes.oneReverseEngineering">
      Crackmes.oneReverseEngineering
@@ -3676,6 +3630,35 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/2873/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2">
+    <a href="ctfs/cruXipher">
+     cruXipher
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/cruXipher/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3369/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/cruXipher/2024">
+     2024
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2559/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -12473,6 +12456,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/622/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/SecurITyChallengeVianuCTF">
+     SecurITyChallengeVianuCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/SecurITyChallengeVianuCTF/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3524/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
