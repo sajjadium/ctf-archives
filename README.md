@@ -1372,6 +1372,64 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="3">
+    <a href="ctfs/BSidesAlgiers">
+     BSidesAlgiers
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesBOS">
+     BSidesBOS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesBOS/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/BSidesCanberra">
      BSides Canberra
@@ -1491,64 +1549,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1397/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/BSidesAlgiers">
-     BSidesAlgiers
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesBOS">
-     BSidesBOS
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesBOS/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
