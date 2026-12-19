@@ -992,7 +992,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/AppSecVillage">
-     AppSecVillage (CTF)2
+     AppSecVillage
     </a>
    </td>
    <td>
@@ -1345,7 +1345,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/BSidesAhmedabad">
-     BSides Ahmedabad
+     BSidesAhmedabad
     </a>
    </td>
    <td>
@@ -1374,7 +1374,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/BSidesCanberra">
-     BSides Canberra
+     BSidesCanberra
     </a>
    </td>
    <td>
@@ -1391,7 +1391,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/BSidesDelhi">
-     BSides Delhi
+     BSidesDelhi
     </a>
    </td>
    <td>
@@ -1423,7 +1423,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/BSidesIndore">
-     BSides Indore
+     BSidesIndore
     </a>
    </td>
    <td>
@@ -1440,7 +1440,7 @@
   <tr>
    <td rowspan="3">
     <a href="ctfs/BSidesMumbai">
-     BSides Mumbai
+     BSidesMumbai
     </a>
    </td>
    <td>
@@ -1481,7 +1481,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/BSidesNoida">
-     BSides Noida
+     BSidesNoida
     </a>
    </td>
    <td>
@@ -2573,7 +2573,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/ByteCTF">
-     Byte
+     ByteCTF
     </a>
    </td>
    <td>
@@ -2590,7 +2590,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/ByteBandits">
-     Byte Bandits
+     ByteBandits
     </a>
    </td>
    <td>
@@ -2692,7 +2692,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/CodeBlue">
-     CODE BLUE
+     CodeBlue
     </a>
    </td>
    <td>
@@ -4436,7 +4436,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/DarkCTF">
-     Dark
+     DarkCTF
     </a>
    </td>
    <td>
@@ -5153,7 +5153,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/EvlzCTF">
-     Evlz
+     EvlzCTF
     </a>
    </td>
    <td>
@@ -5199,7 +5199,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/FacebookCTF">
-     Facebook
+     FacebookCTF
     </a>
    </td>
    <td>
@@ -5390,7 +5390,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/FwordCTF">
-     Fword
+     FwordCTF
     </a>
    </td>
    <td>
@@ -5610,7 +5610,7 @@
   <tr>
    <td rowspan="8">
     <a href="ctfs/GoogleCTF">
-     Google
+     GoogleCTF
     </a>
    </td>
    <td>
@@ -5711,7 +5711,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/GLSC">
-     Great Lakes Security Conference
+     GLSC
     </a>
    </td>
    <td>
@@ -6129,7 +6129,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/HackTheVote">
-     Hack The Vote
+     HackTheVote
     </a>
    </td>
    <td>
@@ -6146,7 +6146,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/HackZoneTunisia">
-     Hack Zone Tunisia
+     HackZoneTunisia
     </a>
    </td>
    <td>
@@ -6487,7 +6487,7 @@
   <tr>
    <td rowspan="3">
     <a href="ctfs/HackersPlayground">
-     Hacker's Playground
+     HackersPlayground
     </a>
    </td>
    <td>
@@ -6770,7 +6770,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/HexionCTF">
-     Hexion
+     HexionCTF
     </a>
    </td>
    <td>
@@ -6954,7 +6954,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/INShAck">
-     INS'hAck
+     INShAck
     </a>
    </td>
    <td>
@@ -7677,7 +7677,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/KasperskyCTF">
-     Kaspersky
+     KasperskyCTF
     </a>
    </td>
    <td>
@@ -8213,7 +8213,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/LedgerDonjon">
-     Ledger Donjon
+     LedgerDonjon
     </a>
    </td>
    <td>
@@ -8612,7 +8612,7 @@
   <tr>
    <td rowspan="3">
     <a href="ctfs/MidnightFlag">
-     Midnight Flag
+     MidnightFlag
     </a>
    </td>
    <td>
@@ -9008,7 +9008,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/NTUA_H4CK">
-     NOESCAPE
+     NTUA_H4CK
     </a>
    </td>
    <td>
@@ -9286,7 +9286,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/NuitduHack">
-     Nuit du Hack
+     NuitduHack
     </a>
    </td>
    <td>
@@ -9388,7 +9388,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/OverTheWireAdventBonanza">
-     OverTheWire Advent Bonanza
+     OverTheWireAdventBonanza
     </a>
    </td>
    <td>
@@ -9601,7 +9601,7 @@
   <tr>
    <td rowspan="8">
     <a href="ctfs/PlaidCTF">
-     Plaid
+     PlaidCTF
     </a>
    </td>
    <td>
@@ -9787,7 +9787,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/PoseidonCTF">
-     Poseidon
+     PoseidonCTF
     </a>
    </td>
    <td>
@@ -10425,7 +10425,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/RaziCTF">
-     Razi
+     RaziCTF
     </a>
    </td>
    <td>
@@ -10442,7 +10442,7 @@
   <tr>
    <td rowspan="5">
     <a href="ctfs/RealWorld">
-     Real World
+     RealWorld
     </a>
    </td>
    <td>
@@ -11141,7 +11141,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/SecurityFest">
-     Security Fest
+     SecurityFest
     </a>
    </td>
    <td>
@@ -11293,7 +11293,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/SharkyCTF">
-     Sharky
+     SharkyCTF
     </a>
    </td>
    <td>
@@ -11808,7 +11808,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/SyskronSecurity">
-     Syskron Security
+     SyskronSecurity
     </a>
    </td>
    <td>
@@ -12055,7 +12055,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/TGHACK">
-     TG:HACK
+     TGHACK
     </a>
    </td>
    <td>
@@ -13019,7 +13019,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/iCTF">
-     UCSB iCTF
+     iCTF
     </a>
    </td>
    <td>
@@ -13774,7 +13774,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/ViettelMates">
-     Viettel Mates
+     ViettelMates
     </a>
    </td>
    <td>
@@ -14335,7 +14335,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/WhiteHat">
-     WhiteHat Grand Prix
+     WhiteHat
     </a>
    </td>
    <td>
@@ -15737,7 +15737,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/osuigaming">
-     osu!gaming
+     osuigaming
     </a>
    </td>
    <td>
@@ -16189,7 +16189,7 @@
   <tr>
    <td rowspan="1">
     <a href="ctfs/watevrCTF">
-     watevr
+     watevrCTF
     </a>
    </td>
    <td>
