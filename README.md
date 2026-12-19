@@ -16,7 +16,7 @@
   <tr>
    <td rowspan="2">
     <a href="ctfs/kksctf">
-     #kksctf
+     kksctf
     </a>
    </td>
    <td>
@@ -45,7 +45,7 @@
   <tr>
    <td rowspan="5">
     <a href="ctfs/StarCTF">
-     *CTF
+     StarCTF
     </a>
    </td>
    <td>
