@@ -1372,6 +1372,64 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="3">
+    <a href="ctfs/BSidesAlgiers">
+     BSidesAlgiers
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2025">
+     2025
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2023">
+     2023
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td>
+    <a href="ctfs/BSidesAlgiers/2020/Quals">
+     2020 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/BSidesBOS">
+     BSidesBOS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BSidesBOS/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="1">
     <a href="ctfs/BSidesCanberra">
      BSidesCanberra
@@ -1491,64 +1549,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1397/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="3">
-    <a href="ctfs/BSidesAlgiers">
-     BSidesAlgiers
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2025">
-     2025
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/2962/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2023">
-     2023
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1950/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td>
-    <a href="ctfs/BSidesAlgiers/2020/Quals">
-     2020 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1220/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/BSidesBOS">
-     BSidesBOS
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/BSidesBOS/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1125/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2571,23 +2571,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/ByteCTF">
-     ByteCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/ByteCTF/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1114/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="2">
     <a href="ctfs/ByteBandits">
      ByteBandits
@@ -2612,6 +2595,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1022/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/ByteCTF">
+     ByteCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/ByteCTF/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1114/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -2685,23 +2685,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/854/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/CodeBlue">
-     CodeBlue
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/CodeBlue/2018/Quals">
-     2018 Quals
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/636/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -3283,6 +3266,23 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/1350/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/CodeBlue">
+     CodeBlue
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/CodeBlue/2018/Quals">
+     2018 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/636/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -5468,6 +5468,23 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/GLSC">
+     GLSC
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/GLSC/2021">
+     2021
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1341/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="3">
     <a href="ctfs/GPN">
      GPN
@@ -5704,23 +5721,6 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/623/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/GLSC">
-     GLSC
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/GLSC/2021">
-     2021
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1341/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -6127,40 +6127,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackTheVote">
-     HackTheVote
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackTheVote/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1017/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
-   <td rowspan="1">
-    <a href="ctfs/HackZoneTunisia">
-     HackZoneTunisia
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/HackZoneTunisia/2020">
-     2020
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/1029/tasks/" target="_blank">
-     CTFtime
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="9">
     <a href="ctfs/Hack.lu">
      Hack.lu
@@ -6451,6 +6417,40 @@
    </td>
    <td>
     <a href="https://ctftime.org/event/956/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackTheVote">
+     HackTheVote
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackTheVote/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1017/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/HackZoneTunisia">
+     HackZoneTunisia
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/HackZoneTunisia/2020">
+     2020
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/1029/tasks/" target="_blank">
      CTFtime
     </a>
    </td>
@@ -13017,26 +13017,6 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="1">
-    <a href="ctfs/iCTF">
-     iCTF
-    </a>
-   </td>
-   <td>
-    <a href="ctfs/iCTF/2018">
-     2018
-    </a>
-   </td>
-   <td>
-    <a href="https://ctftime.org/event/567/tasks/" target="_blank">
-     CTFtime
-    </a>
-    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/iCTF/2018">
-     PersianCats
-    </a>
-   </td>
-  </tr>
-  <tr>
    <td rowspan="2">
     <a href="ctfs/UCTF">
      UCTF
@@ -15126,6 +15106,26 @@
    <td>
     <a href="https://ctftime.org/event/647/tasks/" target="_blank">
      CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
+    <a href="ctfs/iCTF">
+     iCTF
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/iCTF/2018">
+     2018
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/567/tasks/" target="_blank">
+     CTFtime
+    </a>
+    <a href="https://github.com/sajjadium/ctf-writeups/tree/master/iCTF/2018">
+     PersianCats
     </a>
    </td>
   </tr>
