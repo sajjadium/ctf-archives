@@ -1,0 +1,1 @@
+Don the armor that does not burn, and stand before Messmer in the Shadow Keep. His flame reads aloud what is written before it, yet recoils from every blasphemy. Speak a decree pure enough to pass the wards, and sharp enough to bite.
