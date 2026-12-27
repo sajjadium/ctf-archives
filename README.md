@@ -15207,6 +15207,23 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/idktheCTF2026S40000InPrizes">
+     idktheCTF2026S40000InPrizes
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/idktheCTF2026S40000InPrizes/2026">
+     2026
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3429/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="4">
     <a href="ctfs/insomnihack">
      insomnihack

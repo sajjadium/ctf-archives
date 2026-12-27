@@ -80,7 +80,7 @@ def is_valid(line):
   if line.strip().lower() == 'click':
     return False
 
-  if re.search(r'^https?://', line.lower()) and 'renater.fr' not in line.lower() and 'drive.google.com' not in line.lower() and 'amazonaws.com' not in line.lower() and 'youtube.com' not in line.lower() and 'docs.google.com' not in line.lower() and 'mega.nz' not in line.lower() and 'googleapis.com' not in line.lower() and 'github.com' not in line.lower() and 'volgactf.ru' not in line.lower():
+  if re.search(r'^https?://', line.lower()) and 'renater.fr' not in line.lower() and 'drive.google.com' not in line.lower() and 'amazonaws.com' not in line.lower() and 'youtube.com' not in line.lower() and 'docs.google.com' not in line.lower() and 'mega.nz' not in line.lower() and 'googleapis.com' not in line.lower() and 'github.com' not in line.lower() and 'volgactf.ru' not in line.lower() and 'youtu.be' not in line.lower():
     return False
 
   if line.strip().lower() == 'ja / en':
@@ -275,7 +275,7 @@ def is_valid(line):
   return True
 
 def replace_special_characters(line):
-  return line.replace(u'\u1d2c', 'A').replace(u'\u1d64', 'U').replace(u'\u00e4', 'a').replace('@', 'a').replace('$', 's').replace('&', 'and').replace('👻', 'Ghost').replace('è', 'e').replace('🏃', 'Ran').replace('é', 'e').replace('ö', 'o').replace('É', 'E').replace('കുട്ടി', 'child').replace('⛳', 'flag').replace('<3', 'heart').replace('🐍', 'snake').replace('å', 'a').replace('Å', 'A').replace('𝑪', 'C').replace('𝑷', 'P').replace('ε', 'e').replace('√', 'sqrt').replace('🅱️', 'B').replace('ś', 's').replace('ę', 'e').replace('Δ', 'A').replace('ς', 'C').replace('²', '2').replace('ñ', 'n').replace('🐺', 'wolf').replace('π', 'pi').replace('ø', 'o').replace('à', 'a').replace('ɪ', 'I').replace('ʌ', 'A').replace('☾', 'Moon').replace('🦀', 'Crab').replace('Ö', 'O').replace('Ä', 'A').replace('Ø', 'O').replace('③', '3').replace('⑥', '6').replace('³', '3').replace('ō', 'o').replace('ā', 'a').replace('α', 'a').replace('ü', 'u').replace(':(', 'sad').replace('λ', 'lambda').replace('ɹ', 'r').replace('ǝ', 'e').replace('ả', 'a').replace('ó', 'o')
+  return line.replace(u'\u1d2c', 'A').replace(u'\u1d64', 'U').replace(u'\u00e4', 'a').replace('@', 'a').replace('$', 's').replace('&', 'and').replace('👻', 'Ghost').replace('è', 'e').replace('🏃', 'Ran').replace('é', 'e').replace('ö', 'o').replace('É', 'E').replace('കുട്ടി', 'child').replace('⛳', 'flag').replace('<3', 'heart').replace('🐍', 'snake').replace('å', 'a').replace('Å', 'A').replace('𝑪', 'C').replace('𝑷', 'P').replace('ε', 'e').replace('√', 'sqrt').replace('🅱️', 'B').replace('ś', 's').replace('ę', 'e').replace('Δ', 'A').replace('ς', 'C').replace('²', '2').replace('ñ', 'n').replace('🐺', 'wolf').replace('π', 'pi').replace('ø', 'o').replace('à', 'a').replace('ɪ', 'I').replace('ʌ', 'A').replace('☾', 'Moon').replace('🦀', 'Crab').replace('Ö', 'O').replace('Ä', 'A').replace('Ø', 'O').replace('③', '3').replace('⑥', '6').replace('³', '3').replace('ō', 'o').replace('ā', 'a').replace('α', 'a').replace('ü', 'u').replace(':(', 'sad').replace('λ', 'lambda').replace('ɹ', 'r').replace('ǝ', 'e').replace('ả', 'a').replace('ó', 'o').replace('ǐ', 'i').replace('ò', 'o').replace('á', 'a')
 
 def get_challenge_name(line):
   labels = set(['koth', 'golf', 'assembly', 'glass', 'cpp', 'esolang', 'pwn', 'mewlix', 'esolang', 'js', 'pyjail', 'jq', 'osint', 'pickle', 'rust'])

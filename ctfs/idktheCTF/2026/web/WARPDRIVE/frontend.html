@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARPDRIVE Notes</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;color:#16181d;background:#fafafa}
+  h1{font-size:22px;margin-bottom:4px}
+  .muted{color:#8a8f98;font-size:12.5px}
+  .card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:16px 18px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .card h3{margin:0 0 10px;font-size:15px}
+  button{padding:7px 16px;border:1px solid #9aa0a8;border-radius:7px;background:#f2f3f5;cursor:pointer;font-size:13.5px}
+  button:hover{background:#e8eaed}
+  #notes,#ping{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:#333;margin:10px 0;min-height:18px}
+  .lock{opacity:.55}
+  footer{margin-top:28px;font-size:11.5px;color:#9aa0a8}
+</style>
+</head>
+<body>
+<h1>WARPDRIVE Notes</h1>
+<p class="muted">internal notes service, fronted by the warpdrive edge gateway</p>
+
+<div class="card">
+  <h3>Latest imported user</h3>
+  <div id="notes">(no data)</div>
+  <button onclick="loadNotes()">GET /notes</button>
+</div>
+
+<div class="card">
+  <h3>Ping origin</h3>
+  <div id="ping">(no data)</div>
+  <button onclick="ping()">POST /submit</button>
+</div>
+
+<div class="card lock">
+  <h3>Admin importer</h3>
+  <p class="muted">user records are loaded through POST /import by tooling that
+  runs on the origin network only. The gateway rejects this path from here.</p>
+  <button onclick="adminImport()">Open importer</button>
+</div>
+
+<footer>warpdrive &middot; 40 Gbps edge policy gateway &middot; origin is not reachable from outside</footer>
+
+<script>
+async function loadNotes() {
+  try {
+    const r = await fetch('/notes');
+    const t = await r.text();
+    document.getElementById('notes').textContent = r.status + ' | ' + t.trim();
+  } catch (e) {
+    document.getElementById('notes').textContent = 'error: ' + e;
+  }
+}
+async function ping() {
+  try {
+    const r = await fetch('/submit', { method: 'POST' });
+    const t = await r.text();
+    document.getElementById('ping').textContent = r.status + ' | ' + t.trim();
+  } catch (e) {
+    document.getElementById('ping').textContent = 'error: ' + e;
+  }
+}
+function adminImport() {
+  alert('the importer runs on the origin network only -- your requests never leave the edge');
+}
+loadNotes();
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Velta
+
+I'm like BASICALLY friends with Onett, which is why I think he should give me infinite super smoothies in Bee Swarm Simulator. So like Onett has this friend who "claims that it's his game", then that friend has a friend who is "a black potato", then that other friend has a friend who is a fan of "peaches", but that friend has a friend who wanted a name but it "was taken", and I'm friends with him. I have an idea, ILL MAKE MY OWN BEESWARM, with INFINITE super smoothies. Might add some other stuff there as well...
