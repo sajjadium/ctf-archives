@@ -12148,6 +12148,23 @@
   </tr>
   <tr>
    <td rowspan="1">
+    <a href="ctfs/THEFINALEXPLOIT">
+     THEFINALEXPLOIT
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/THEFINALEXPLOIT/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3511/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="1">
     <a href="ctfs/THEMCTF">
      THEMCTF
     </a>
