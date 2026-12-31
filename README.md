@@ -1728,6 +1728,23 @@
    </td>
   </tr>
   <tr>
+   <td rowspan="1">
+    <a href="ctfs/BYPASS">
+     BYPASS
+    </a>
+   </td>
+   <td>
+    <a href="ctfs/BYPASS/2026/Quals">
+     2026 Quals
+    </a>
+   </td>
+   <td>
+    <a href="https://ctftime.org/event/3548/tasks/" target="_blank">
+     CTFtime
+    </a>
+   </td>
+  </tr>
+  <tr>
    <td rowspan="5">
     <a href="ctfs/BYUCTF">
      BYUCTF
